@@ -1,0 +1,15 @@
+{
+  "year": 2026,
+  "province": "ON",
+  "ordinary_income": 143000,
+  "interest_income": 6200,
+  "realized_capital_gains": 24000,
+  "rrsp_room": 28000,
+  "fhsa_room": 8000,
+  "prior_loss_balance": 6000,
+  "available_cash": 25000,
+  "fhsa_eligible": true,
+  "step": 500,
+  "rrsp_return": 0.04,
+  "fhsa_return": 0.06
+}

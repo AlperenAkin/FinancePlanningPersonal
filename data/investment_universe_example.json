@@ -1,0 +1,23 @@
+[
+  {
+    "symbol": "ETF-LOW-DEMO",
+    "name": "Demonstration lower-risk ETF",
+    "instrument_type": "ETF",
+    "risk_score": 1,
+    "annual_return_scenario": 0.025
+  },
+  {
+    "symbol": "ETF-DEMO",
+    "name": "Demonstration diversified ETF",
+    "instrument_type": "ETF",
+    "risk_score": 2,
+    "annual_return_scenario": 0.04
+  },
+  {
+    "symbol": "STOCK-DEMO",
+    "name": "Demonstration individual stock",
+    "instrument_type": "stock",
+    "risk_score": 5,
+    "annual_return_scenario": 0.09
+  }
+]

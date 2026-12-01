@@ -1,0 +1,37 @@
+{
+  "tax": {
+    "year": 2025,
+    "province": "ON",
+    "ordinary_income": 90000,
+    "interest_income": 1000,
+    "realized_capital_gains": 1500,
+    "rrsp_room": 1500,
+    "fhsa_room": 500,
+    "prior_loss_balance": 2500,
+    "available_cash": 8500,
+    "fhsa_eligible": false,
+    "step": 500,
+    "rrsp_return": -0.07,
+    "fhsa_return": 0.13
+  },
+  "investment": {
+    "tfsa_room": 23500,
+    "tfsa_return": -0.02,
+    "non_registered_limit": 29500,
+    "non_registered_price_return": 0.11,
+    "non_registered_interest_rate": 0.02,
+    "non_registered_sale_fraction": 0.25,
+    "persona": {
+      "kind": "employee",
+      "donation_receipts_available": 1000,
+      "workplace_contribution_limit": 1000,
+      "workplace_match_rate": 0.5,
+      "workplace_match_limit": 500
+    }
+  },
+  "account_risk_scores": {
+    "RRSP": 2,
+    "FHSA": 4,
+    "TFSA": 1
+  }
+}

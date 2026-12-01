@@ -1,0 +1,77 @@
+{
+  "jurisdiction": "CA-federal",
+  "tax_year": 2023,
+  "capital_gains_inclusion_rate": 0.5,
+  "brackets": [
+    {
+      "from": 0,
+      "to": 53359,
+      "rate": 0.15
+    },
+    {
+      "from": 53359,
+      "to": 106717,
+      "rate": 0.205
+    },
+    {
+      "from": 106717,
+      "to": 165430,
+      "rate": 0.26
+    },
+    {
+      "from": 165430,
+      "to": 235675,
+      "rate": 0.29
+    },
+    {
+      "from": 235675,
+      "to": null,
+      "rate": 0.33
+    }
+  ],
+  "credit_rate": 0.15,
+  "basic_personal_amount": {
+    "max": 15000,
+    "min": 13520,
+    "phase_out_start": 165430,
+    "phase_out_end": 235675,
+    "note": "Max applies at or below phase_out_start; phases linearly down to min at phase_out_end."
+  },
+  "other_amounts": {
+    "canada_employment_amount_max": 1368,
+    "age_amount": 8396,
+    "age_amount_net_income_threshold": 42335,
+    "disability_amount": 9428,
+    "tfsa_annual_limit": 6500,
+    "oas_repayment_threshold": 86912
+  },
+  "notes": [],
+  "sources": [
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  ],
+  "payroll": {
+    "cpp": {
+      "max_pensionable_earnings": 66600,
+      "basic_exemption": 3500,
+      "max_contributory_earnings": 63100,
+      "rate": 0.0595,
+      "employee_max": 3754.45
+    },
+    "cpp2": null,
+    "ei_standard": {
+      "max_insurable_earnings": 61500,
+      "rate": 0.0163,
+      "employee_max": 1002.45
+    },
+    "ei_quebec": {
+      "max_insurable_earnings": 61500,
+      "rate": 0.0127,
+      "employee_max": 781.05
+    },
+    "note": "Reference copy of CRA CPP/CPP2/EI figures. Residents outside Quebec use cpp, cpp2 and ei_standard; Quebec residents use QPP/QPIP (see quebec file) and ei_quebec. Employer premium = 1.4 x employee premium."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "jurisdiction": "CA-QC",
+  "tax_year": 2023,
+  "brackets": [
+    {
+      "from": 0,
+      "to": 49275,
+      "rate": 0.14
+    },
+    {
+      "from": 49275,
+      "to": 98540,
+      "rate": 0.19
+    },
+    {
+      "from": 98540,
+      "to": 119910,
+      "rate": 0.24
+    },
+    {
+      "from": 119910,
+      "to": null,
+      "rate": 0.2575
+    }
+  ],
+  "credit_rate": 0.14,
+  "basic_personal_amount": 17183,
+  "other_amounts": {
+    "age_amount": 3614,
+    "retirement_income_amount": 3211,
+    "living_alone_amount": 1969,
+    "other_dependants_amount": 5154,
+    "reduction_threshold": 38945,
+    "deduction_for_workers_max": 1315
+  },
+  "federal_abatement_rate": 0.165,
+  "federal_abatement_note": "Quebec residents get a 16.5% reduction of basic federal tax (applied after the federal BPA credit). Use the same federal_YYYY.json then apply this.",
+  "payroll": {
+    "qpp": {
+      "max_pensionable_earnings": 66600,
+      "basic_exemption": 3500,
+      "rate": 0.064,
+      "employee_max": 4038.4,
+      "qpp2": null
+    },
+    "qpip": {
+      "max_insurable_earnings": 91000,
+      "employee_rate": 0.00494
+    },
+    "note": "Quebec residents pay QPP (not CPP) and QPIP, plus EI at the reduced Quebec rate. Employer premium = 1.4 x employee premium.",
+    "ei": {
+      "max_insurable_earnings": 61500,
+      "rate": 0.0127,
+      "employee_max": 781.05
+    }
+  },
+  "surtax": null,
+  "health_premium": null,
+  "verification_status": {
+    "brackets": "verified - Revenu Quebec (official)",
+    "basic_personal_amount": "verified - Revenu Quebec (official)",
+    "other_amounts": "verified - Revenu Quebec (official)",
+    "payroll": "verified - Revenu Quebec (official)",
+    "ei": "verified - CRA official page"
+  },
+  "sources": [
+    "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/employers-kit/principal-changes-for-2023/",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  ]
+}

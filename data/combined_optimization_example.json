@@ -1,0 +1,31 @@
+{
+  "tax": {
+    "year": 2026,
+    "province": "ON",
+    "ordinary_income": 143000,
+    "interest_income": 6200,
+    "realized_capital_gains": 24000,
+    "rrsp_room": 28000,
+    "fhsa_room": 8000,
+    "prior_loss_balance": 6000,
+    "available_cash": 25000,
+    "fhsa_eligible": true,
+    "step": 500,
+    "rrsp_return": 0.04,
+    "fhsa_return": 0.06
+  },
+  "investment": {
+    "tfsa_room": 15000,
+    "minimum_cash_reserve": 0,
+    "tfsa_return": 0.07,
+    "non_registered_limit": 25000,
+    "non_registered_price_return": 0.08,
+    "non_registered_interest_rate": 0.01,
+    "non_registered_sale_fraction": 0.25
+  },
+  "account_risk_scores": {
+    "RRSP": 2,
+    "FHSA": 1,
+    "TFSA": 2
+  }
+}

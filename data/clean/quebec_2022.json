@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "CA-QC",
+  "tax_year": 2022,
+  "brackets": [
+    {
+      "from": 0,
+      "to": 46295,
+      "rate": 0.15
+    },
+    {
+      "from": 46295,
+      "to": 92580,
+      "rate": 0.2
+    },
+    {
+      "from": 92580,
+      "to": 112655,
+      "rate": 0.24
+    },
+    {
+      "from": 112655,
+      "to": null,
+      "rate": 0.2575
+    }
+  ],
+  "credit_rate": 0.15,
+  "basic_personal_amount": 16143,
+  "other_amounts": {
+    "age_amount": null,
+    "retirement_income_amount": 3017,
+    "living_alone_amount": 1850,
+    "other_dependants_amount": null,
+    "reduction_threshold": null,
+    "deduction_for_workers_max": null
+  },
+  "federal_abatement_rate": 0.165,
+  "federal_abatement_note": "Quebec residents get a 16.5% reduction of basic federal tax (applied after the federal BPA credit). Use the same federal_YYYY.json then apply this.",
+  "payroll": {
+    "qpp": null,
+    "qpip": null,
+    "note": "Quebec residents pay QPP (not CPP) and QPIP, plus EI at the reduced Quebec rate. Employer premium = 1.4 x employee premium.",
+    "ei": {
+      "max_insurable_earnings": 60300,
+      "rate": 0.012,
+      "employee_max": 723.6
+    }
+  },
+  "surtax": null,
+  "health_premium": null,
+  "verification_status": {
+    "brackets": "thresholds official (Quebec Finance PDF); 15%/20%/24%/25.75% rates from secondary sources (Raymond James budget bulletin, TaxTips)",
+    "basic_personal_amount": "verified - Quebec Finance PDF",
+    "other_amounts": "partially verified - Quebec Finance PDF; rest null",
+    "payroll": "TODO for 2022",
+    "ei": "verified - CRA official page"
+  },
+  "sources": [
+    "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2023.pdf",
+    "https://raymondjames.ca/deborahreid/insights/2022/06/07/tax-flash-bulletin-2022-quebec-budget-highlights",
+    "https://www.taxtips.ca/priortaxrates/tax-rates-2021-2022/qc.htm",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  ]
+}

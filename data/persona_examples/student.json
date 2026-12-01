@@ -1,0 +1,37 @@
+{
+  "tax": {
+    "year": 2025,
+    "province": "ON",
+    "ordinary_income": 25000,
+    "interest_income": 0,
+    "realized_capital_gains": 0,
+    "rrsp_room": 500,
+    "fhsa_room": 7500,
+    "prior_loss_balance": 1000,
+    "available_cash": 34000,
+    "fhsa_eligible": false,
+    "step": 500,
+    "rrsp_return": -0.06,
+    "fhsa_return": -0.09
+  },
+  "investment": {
+    "tfsa_room": 10000,
+    "tfsa_return": 0.06,
+    "non_registered_limit": 13000,
+    "non_registered_price_return": -0.11,
+    "non_registered_interest_rate": 0.01,
+    "non_registered_sale_fraction": 1,
+    "persona": {
+      "kind": "student",
+      "tuition_current_year": 10000,
+      "tuition_recipient_income": 20000,
+      "tuition_alternate_recipient_income": 100000,
+      "student_loan_interest_available": 1000
+    }
+  },
+  "account_risk_scores": {
+    "RRSP": 1,
+    "FHSA": 3,
+    "TFSA": 5
+  }
+}

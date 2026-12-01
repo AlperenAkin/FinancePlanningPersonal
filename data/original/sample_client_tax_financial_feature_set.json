@@ -1,0 +1,1433 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Synthetic sample input feature set for a student AI + evolutionary computation financial planning project in Ontario/Canada.",
+  "notice": "Academic simulation only. Not tax, legal, accounting, investment, or financial advice. Professional review is mandatory for flagged recommendations.",
+  "feature_currency_default": "CAD",
+  "features_flat": {
+    "client_id": "SIM-ONT-0001",
+    "tax_year": 2026,
+    "province_dec31": "Ontario",
+    "planning_start_year": 2026,
+    "projection_step_years": 3,
+    "projection_horizon_years": 30,
+    "optimization_mode": "balanced",
+    "ga_population_size": 150,
+    "ga_generations": 80,
+    "ga_mutation_rate": 0.08,
+    "ga_crossover_rate": 0.7,
+    "monte_carlo_trials": 1000,
+    "person_or_entity_type": "individual",
+    "residency_status": "resident",
+    "newcomer_emigrant_status": "none",
+    "age": 45,
+    "marital_status": "married",
+    "spouse_net_income": 62000,
+    "dependants_count": 2,
+    "shared_custody_indicator": "no",
+    "disability_tax_credit_status": "none",
+    "senior_status": "no",
+    "deceased_estate_status": "no",
+    "bankruptcy_or_proposal_status": "none",
+    "indigenous_exemption_review": "no",
+    "us_person_or_cross_border_taxpayer": "yes",
+    "foreign_tax_residencies_count": 0,
+    "cra_authorization_available": "yes",
+    "business_number_exists": "yes",
+    "gst_hst_registered": "yes",
+    "payroll_registered": "yes",
+    "import_export_account_exists": "no",
+    "corporation_T2_required": "yes",
+    "trust_T3_required": "no",
+    "partnership_T5013_required": "yes",
+    "prior_noa_available": "yes",
+    "t1135_required": "yes",
+    "uht_review_required": "no",
+    "vacancy_tax_review_required": "yes",
+    "instalment_required": "yes",
+    "employment_income": 118000,
+    "commission_income": 10000,
+    "bonus_income": 15000,
+    "tips_income": 0,
+    "taxable_benefits_value": 8500,
+    "security_option_benefit": 0,
+    "severance_retiring_allowance": 0,
+    "director_executor_fees": 0,
+    "self_employment_gross_income": 95000,
+    "professional_practice_income": 0,
+    "gig_platform_income": 12000,
+    "ecommerce_resale_income": 8000,
+    "partnership_income": 18000,
+    "farming_fishing_resource_income": 0,
+    "business_grants_subsidies": 5000,
+    "residential_rental_income": 36000,
+    "commercial_rental_income": 0,
+    "short_term_rental_income": 9000,
+    "incidental_property_income": 1500,
+    "royalties_income": 0,
+    "interest_income": 6200,
+    "eligible_dividends": 9500,
+    "other_than_eligible_dividends": 3000,
+    "foreign_dividends": 4200,
+    "trust_fund_reit_distributions": 5500,
+    "private_lending_interest": 3200,
+    "capital_gains_realized": 24000,
+    "capital_gains_deferred": 0,
+    "crypto_income_or_gains": 2500,
+    "pension_income": 0,
+    "cpp_qpp_income": 0,
+    "oas_income": 0,
+    "rrsp_withdrawals": 0,
+    "rrif_withdrawals": 0,
+    "foreign_pension_income": 0,
+    "scholarship_bursary_income": 0,
+    "taxable_legal_settlement": 0,
+    "child_care_expenses": 12000,
+    "medical_expenses": 4500,
+    "moving_expenses": 0,
+    "professional_dues": 1500,
+    "employment_expenses": 2500,
+    "employee_home_office_expenses": 1200,
+    "support_payments": 0,
+    "deductible_legal_fees": 0,
+    "donations": 3000,
+    "tuition_amount": 0,
+    "student_loan_interest": 0,
+    "property_tax_paid_personal": 6500,
+    "rent_paid_personal": 0,
+    "home_energy_costs": 3000,
+    "investment_counsel_fees": 1800,
+    "carrying_charges": 2200,
+    "interest_paid_to_earn_income": 7800,
+    "margin_interest": 1600,
+    "foreign_taxes_paid": 1100,
+    "transaction_costs": 900,
+    "capital_losses_realized": 6000,
+    "non_capital_loss_carryforward": 0,
+    "rental_loss_current": 0,
+    "farm_loss_current": 0,
+    "abil_claimed": 0,
+    "business_advertising_expense": 4500,
+    "business_professional_fees": 5000,
+    "business_bank_charges": 850,
+    "office_rent_utilities_internet": 7200,
+    "software_subscriptions": 2600,
+    "inventory_cogs": 21000,
+    "wages_subcontractors_benefits": 32000,
+    "business_insurance_licenses": 2200,
+    "meals_entertainment": 1400,
+    "business_travel_delivery_freight": 3800,
+    "motor_vehicle_expenses": 6200,
+    "business_use_home_expenses": 5200,
+    "repairs_maintenance_expense": 8600,
+    "cca_claimed_business": 9000,
+    "gst_hst_itcs_claimed": 5800,
+    "rental_mortgage_interest": 14000,
+    "rental_property_taxes_condo_insurance_utilities": 18000,
+    "rental_repairs_management_fees": 7500,
+    "rental_bad_debt": 0,
+    "principal_residence_fmv": 950000,
+    "principal_residence_acb": 620000,
+    "principal_residence_rental_percent": 20,
+    "second_home_fmv": 0,
+    "rental_property_fmv": 650000,
+    "commercial_property_fmv": 0,
+    "farmland_managed_forest_fmv": 0,
+    "vacant_development_land_fmv": 0,
+    "foreign_real_estate_cost": 180000,
+    "personal_use_property_value": 40000,
+    "listed_personal_property_value": 15000,
+    "vehicles_value": 38000,
+    "boats_aircraft_value": 0,
+    "tools_equipment_value": 42000,
+    "inventory_value": 16000,
+    "precious_metals_value": 12000,
+    "canadian_cash_deposits": 55000,
+    "foreign_cash_deposits": 25000,
+    "taxable_brokerage_value": 240000,
+    "private_company_shares_value": 120000,
+    "partnership_interest_value": 70000,
+    "crypto_assets_value": 18000,
+    "life_insurance_cash_value": 30000,
+    "total_debt": 760000,
+    "mortgage_debt": 595000,
+    "investment_loan_balance": 70000,
+    "business_loan_balance": 45000,
+    "rrsp_room": 28000,
+    "rrsp_balance": 180000,
+    "spousal_rrsp_balance": 40000,
+    "tfsa_room": 15000,
+    "tfsa_balance": 85000,
+    "fhsa_room": 8000,
+    "fhsa_balance": 12000,
+    "resp_balance": 30000,
+    "rdsp_balance": 0,
+    "rpp_pension_adjustment": 9500,
+    "locked_in_account_balance": 0,
+    "margin_account_value": 60000,
+    "corporate_investment_account_value": 90000,
+    "trust_estate_account_value": 0,
+    "rrsp_contribution_current_year": 18000,
+    "tfsa_contribution_current_year": 6500,
+    "fhsa_contribution_current_year": 8000,
+    "resp_contribution_current_year": 2500,
+    "rdsp_contribution_current_year": 0,
+    "purchased_canadian_shares": 15000,
+    "purchased_foreign_shares": 10000,
+    "purchased_etf_mf_reit": 25000,
+    "purchased_bonds_gics": 20000,
+    "purchased_options_derivatives": 0,
+    "purchased_private_equity": 0,
+    "purchased_partnership_units": 0,
+    "purchased_private_debt": 15000,
+    "purchased_crypto": 2000,
+    "purchased_precious_metals": 5000,
+    "purchased_annuity_insurance": 0,
+    "real_estate_purchase_price": 0,
+    "land_transfer_tax_paid": 0,
+    "renovation_capex": 25000,
+    "business_equipment_purchases": 18000,
+    "vehicle_purchase_business_percent": 60,
+    "inventory_purchases": 20000,
+    "imported_goods_value": 0,
+    "foreign_services_purchased": 0,
+    "supplier_gst_hst_verified": "yes",
+    "gst_hst_net_tax": 12500,
+    "payroll_remittances_due": 8200,
+    "audit_risk_score": 0.38,
+    "compliance_gate_status": "review_required",
+    "liquidity_ratio": 1.8,
+    "debt_service_ratio": 0.34,
+    "risk_tolerance_score": 3,
+    "expected_total_tax_next_year": 68500,
+    "expected_after_tax_net_worth_next_year": 898000,
+    "expected_after_tax_net_worth_year3": 1030000,
+    "expected_after_tax_net_worth_year6": 1240000,
+    "expected_after_tax_net_worth_year9": 1490000,
+    "recommended_strategy_id": "GA-N2-Pareto-014",
+    "planning_priority_class": "balanced_growth"
+  },
+  "features_by_category": {
+    "Project and optimization settings": {
+      "client_id": {
+        "value": "SIM-ONT-0001",
+        "type": "string",
+        "allowed_values": null,
+        "description": "Synthetic or real client identifier. Do not store SIN or sensitive identifiers in modelling tables."
+      },
+      "tax_year": {
+        "value": 2026,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Tax year being optimized or simulated."
+      },
+      "province_dec31": {
+        "value": "Ontario",
+        "type": "categorical",
+        "allowed_values": "Ontario, OtherProvince, NonResident",
+        "description": "Province/territory of residence on December 31; drives provincial tax, credits, and Ontario Health Premium."
+      },
+      "planning_start_year": {
+        "value": 2026,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "First year of the financial projection."
+      },
+      "projection_step_years": {
+        "value": 3,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Scenario comparison interval after the next tax year; default every three years."
+      },
+      "projection_horizon_years": {
+        "value": 30,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Maximum long-term horizon for wealth/tax projection."
+      },
+      "optimization_mode": {
+        "value": "balanced",
+        "type": "categorical",
+        "allowed_values": "min_tax, max_after_tax_wealth, balanced, low_risk, liquidity_first, estate_first",
+        "description": "Primary optimization preference selected by user or advisor."
+      },
+      "ga_population_size": {
+        "value": 150,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Number of candidate strategies generated in the initial evolutionary population."
+      },
+      "ga_generations": {
+        "value": 80,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Number of evolutionary generations used for the strategy search."
+      },
+      "ga_mutation_rate": {
+        "value": 0.08,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Probability of mutating one or more financial-move genes in a candidate strategy."
+      },
+      "ga_crossover_rate": {
+        "value": 0.7,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Probability of recombining strategy genes between parent solutions."
+      },
+      "monte_carlo_trials": {
+        "value": 1000,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Number of stochastic projection trials for investment returns, income variability, and scenario risk."
+      }
+    },
+    "Identity, residency, and status": {
+      "person_or_entity_type": {
+        "value": "individual",
+        "type": "categorical",
+        "allowed_values": "individual, corporation, trust, estate, partnership, family_group",
+        "description": "Legal taxpayer class being analyzed."
+      },
+      "residency_status": {
+        "value": "resident",
+        "type": "categorical",
+        "allowed_values": "resident, non_resident, deemed_resident, factual_resident, part_year_resident, unknown",
+        "description": "Canadian tax residency status."
+      },
+      "newcomer_emigrant_status": {
+        "value": "none",
+        "type": "categorical",
+        "allowed_values": "none, newcomer, emigrant, returning_resident",
+        "description": "Whether the year includes immigration, emigration, or returning-resident facts."
+      },
+      "age": {
+        "value": 45,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Client age at end of tax year."
+      },
+      "marital_status": {
+        "value": "married",
+        "type": "categorical",
+        "allowed_values": "single, married, common_law, separated, divorced, widowed",
+        "description": "Family status for credits/benefits, pension splitting, and attribution rules."
+      },
+      "spouse_net_income": {
+        "value": 62000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Spouse/common-law partner net income where relevant."
+      },
+      "dependants_count": {
+        "value": 2,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Number of dependants in household."
+      },
+      "shared_custody_indicator": {
+        "value": "no",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether child-related benefit calculations may involve shared custody."
+      },
+      "disability_tax_credit_status": {
+        "value": "none",
+        "type": "categorical",
+        "allowed_values": "none, client_approved, dependant_approved, pending, unknown",
+        "description": "DTC status for client or dependant."
+      },
+      "senior_status": {
+        "value": "no",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether age-related senior thresholds apply."
+      },
+      "deceased_estate_status": {
+        "value": "no",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether final return, estate, or trust administration rules apply."
+      },
+      "bankruptcy_or_proposal_status": {
+        "value": "none",
+        "type": "categorical",
+        "allowed_values": "none, bankruptcy, consumer_proposal, discharged, unknown",
+        "description": "Bankruptcy or consumer proposal status that can affect filing periods and refunds."
+      },
+      "indigenous_exemption_review": {
+        "value": "no",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether facts require review of Indigenous tax-exemption rules."
+      },
+      "us_person_or_cross_border_taxpayer": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Flag for possible U.S. person, foreign tax, treaty, or withholding complexity."
+      },
+      "foreign_tax_residencies_count": {
+        "value": 0,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Number of non-Canadian tax residencies to consider."
+      }
+    },
+    "Filing, registration, and compliance": {
+      "cra_authorization_available": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether CRA access/authorization exists for retrieving notices, balances, and contribution room."
+      },
+      "business_number_exists": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether client has a business number or program accounts."
+      },
+      "gst_hst_registered": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether GST/HST registration and return modelling is required."
+      },
+      "payroll_registered": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether payroll/source deduction obligations exist."
+      },
+      "import_export_account_exists": {
+        "value": "no",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether import/export program account is relevant for procurement/imported goods."
+      },
+      "corporation_T2_required": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether one or more corporation tax returns are in scope."
+      },
+      "trust_T3_required": {
+        "value": "no",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether trust or estate return modelling is required."
+      },
+      "partnership_T5013_required": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether partnership information return/slip allocation is required."
+      },
+      "prior_noa_available": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no",
+        "description": "Whether prior notice of assessment is available for balances and carryforwards."
+      },
+      "t1135_required": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether specified foreign property reporting may be required."
+      },
+      "uht_review_required": {
+        "value": "no",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether federal Underused Housing Tax review is required."
+      },
+      "vacancy_tax_review_required": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether municipal vacant unit/home tax review is required."
+      },
+      "instalment_required": {
+        "value": "yes",
+        "type": "boolean",
+        "allowed_values": "yes, no, unknown",
+        "description": "Whether personal/corporate instalments are expected."
+      }
+    },
+    "Income, earnings, and gains": {
+      "employment_income": {
+        "value": 118000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Employment salary, wages, overtime, vacation pay, and taxable payroll income."
+      },
+      "commission_income": {
+        "value": 10000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Sales commissions or commission-like employment/self-employment receipts."
+      },
+      "bonus_income": {
+        "value": 15000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Annual bonus, signing bonus, referral bonus, or incentive pay."
+      },
+      "tips_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Cash/electronic tips, gratuities, and service charges."
+      },
+      "taxable_benefits_value": {
+        "value": 8500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Employer-paid taxable benefits and allowances, including auto/parking/housing as applicable."
+      },
+      "security_option_benefit": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Employment benefit from employee stock options or share-based compensation."
+      },
+      "severance_retiring_allowance": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Severance, retiring allowance, salary continuance, or wage-loss replacement amounts."
+      },
+      "director_executor_fees": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Director, trustee, executor, board, or committee fees."
+      },
+      "self_employment_gross_income": {
+        "value": 95000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Gross revenue from sole proprietorship, professional, consulting, gig, or contract work."
+      },
+      "professional_practice_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Income from regulated professional practice or professional corporation flow-through if relevant."
+      },
+      "gig_platform_income": {
+        "value": 12000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Ride-share, delivery, platform work, or app-based income."
+      },
+      "ecommerce_resale_income": {
+        "value": 8000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Marketplace, resale, drop-shipping, collectible trading, or online-store income."
+      },
+      "partnership_income": {
+        "value": 18000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Income allocated from partnership, limited partnership, or joint venture."
+      },
+      "farming_fishing_resource_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Farming, fishing, timber, resource, or agricultural income."
+      },
+      "business_grants_subsidies": {
+        "value": 5000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Government/business grants, wage subsidies, rent supports, or equipment subsidies."
+      },
+      "residential_rental_income": {
+        "value": 36000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Gross residential rental income from house, condo, duplex, room, or basement unit."
+      },
+      "commercial_rental_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Commercial, industrial, land, parking lot, or farmland rental income."
+      },
+      "short_term_rental_income": {
+        "value": 9000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Airbnb/VRBO or other short-term accommodation income."
+      },
+      "incidental_property_income": {
+        "value": 1500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Parking, storage locker, laundry, vending, billboard, or antenna lease income."
+      },
+      "royalties_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Copyright, patent, software, mineral, or licensing royalties."
+      },
+      "interest_income": {
+        "value": 6200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Bank, GIC, bond, private loan, mortgage, or foreign interest income."
+      },
+      "eligible_dividends": {
+        "value": 9500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Eligible dividends from taxable Canadian corporations."
+      },
+      "other_than_eligible_dividends": {
+        "value": 3000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Other-than-eligible Canadian dividends."
+      },
+      "foreign_dividends": {
+        "value": 4200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Foreign dividends, distributions, and withholding-tax-bearing investment income."
+      },
+      "trust_fund_reit_distributions": {
+        "value": 5500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "T3 allocations, REIT distributions, mutual fund/ETF taxable components."
+      },
+      "private_lending_interest": {
+        "value": 3200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Interest and fees from private loans, MICs, or mortgages receivable."
+      },
+      "capital_gains_realized": {
+        "value": 24000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Realized capital gains from securities, real estate, crypto, or other capital property."
+      },
+      "capital_gains_deferred": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Capital gains deferred through eligible rollover, reserve, or other deferral logic if applicable."
+      },
+      "crypto_income_or_gains": {
+        "value": 2500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Crypto gains, staking, mining, airdrops, swaps, or DeFi taxable events."
+      },
+      "pension_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "RPP, annuity, RRIF, or other pension income eligible/non-eligible for splitting/credits."
+      },
+      "cpp_qpp_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "CPP/QPP pension, disability, survivor, or child benefits."
+      },
+      "oas_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Old Age Security income and potential recovery-tax exposure."
+      },
+      "rrsp_withdrawals": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Taxable RRSP withdrawals including HBP/LLP non-compliance if applicable."
+      },
+      "rrif_withdrawals": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Taxable RRIF withdrawals including minimum/extra payments."
+      },
+      "foreign_pension_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Foreign pension, social security, or retirement-plan payments."
+      },
+      "scholarship_bursary_income": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Scholarships, bursaries, fellowships, or education assistance amounts."
+      },
+      "taxable_legal_settlement": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Taxable portion of settlement, damages, wage replacement, or legal award."
+      }
+    },
+    "Expenses, payments, and losses": {
+      "child_care_expenses": {
+        "value": 12000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Child care expenses potentially deductible subject to eligibility rules."
+      },
+      "medical_expenses": {
+        "value": 4500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Eligible medical and disability-related expenses net of reimbursements."
+      },
+      "moving_expenses": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Eligible moving expenses tied to work, business, or qualifying education."
+      },
+      "professional_dues": {
+        "value": 1500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Union, professional, or like dues."
+      },
+      "employment_expenses": {
+        "value": 2500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Required employment expenses supported by employer certification where necessary."
+      },
+      "employee_home_office_expenses": {
+        "value": 1200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Eligible employee home office/work-space expenses."
+      },
+      "support_payments": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Potentially deductible support payments depending on court order/agreement and type."
+      },
+      "deductible_legal_fees": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Legal fees potentially deductible by purpose and allocation."
+      },
+      "donations": {
+        "value": 3000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Eligible charitable donations or gifts to qualified donees."
+      },
+      "tuition_amount": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Eligible tuition credits or carryforward amounts."
+      },
+      "student_loan_interest": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Eligible student loan interest paid."
+      },
+      "property_tax_paid_personal": {
+        "value": 6500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Personal residence property tax for Ontario credits and possible allocations."
+      },
+      "rent_paid_personal": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Rent paid for Ontario credits and household benefit calculations."
+      },
+      "home_energy_costs": {
+        "value": 3000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Home energy costs relevant to Ontario credits or business/rental allocations."
+      },
+      "investment_counsel_fees": {
+        "value": 1800,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Deductible non-registered investment counsel fees where eligible."
+      },
+      "carrying_charges": {
+        "value": 2200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Carrying charges and investment expenses."
+      },
+      "interest_paid_to_earn_income": {
+        "value": 7800,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Interest on borrowed money used to earn business/property/investment income."
+      },
+      "margin_interest": {
+        "value": 1600,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Interest on margin loans used for taxable investment activities."
+      },
+      "foreign_taxes_paid": {
+        "value": 1100,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Foreign tax paid/withheld for foreign tax credit or deduction analysis."
+      },
+      "transaction_costs": {
+        "value": 900,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Investment/crypto/property transaction costs affecting ACB, proceeds, or deductions."
+      },
+      "capital_losses_realized": {
+        "value": 6000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Realized capital losses available for current/carryback/carryforward use."
+      },
+      "non_capital_loss_carryforward": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Non-capital losses from prior years."
+      },
+      "rental_loss_current": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Net rental loss for current year after allowable expenses."
+      },
+      "farm_loss_current": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Farm/fishing/resource losses subject to special limits."
+      },
+      "abil_claimed": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Allowable business investment loss claimed or under review."
+      },
+      "business_advertising_expense": {
+        "value": 4500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Advertising and promotion expenses."
+      },
+      "business_professional_fees": {
+        "value": 5000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Accounting, legal, bookkeeping, consulting, and professional fees."
+      },
+      "business_bank_charges": {
+        "value": 850,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Bank, merchant, payment processing, and POS fees."
+      },
+      "office_rent_utilities_internet": {
+        "value": 7200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Office, coworking, storage, utilities, telephone, and internet expenses."
+      },
+      "software_subscriptions": {
+        "value": 2600,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Business software, cloud services, subscriptions, and licences."
+      },
+      "inventory_cogs": {
+        "value": 21000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Inventory purchases and cost of goods sold."
+      },
+      "wages_subcontractors_benefits": {
+        "value": 32000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Wages, subcontractors, benefits, and payroll-related expenses."
+      },
+      "business_insurance_licenses": {
+        "value": 2200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Insurance, licences, permits, dues, and subscriptions."
+      },
+      "meals_entertainment": {
+        "value": 1400,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Meals and entertainment subject to limitations and exceptions."
+      },
+      "business_travel_delivery_freight": {
+        "value": 3800,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Travel, delivery, freight, shipping, and lodging expenses."
+      },
+      "motor_vehicle_expenses": {
+        "value": 6200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Business-use portion of motor vehicle costs supported by mileage logs."
+      },
+      "business_use_home_expenses": {
+        "value": 5200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Self-employed/business home office allocation."
+      },
+      "repairs_maintenance_expense": {
+        "value": 8600,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Current repairs and maintenance; distinguish from capital improvements."
+      },
+      "cca_claimed_business": {
+        "value": 9000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Capital cost allowance claimed on business/rental depreciable assets."
+      },
+      "gst_hst_itcs_claimed": {
+        "value": 5800,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "GST/HST input tax credits claimed or projected."
+      },
+      "rental_mortgage_interest": {
+        "value": 14000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Interest on debt used to earn rental income."
+      },
+      "rental_property_taxes_condo_insurance_utilities": {
+        "value": 18000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Rental property tax, condo fees, insurance, and utilities."
+      },
+      "rental_repairs_management_fees": {
+        "value": 7500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Rental repairs, cleaning, landscaping, snow removal, property management, and leasing fees."
+      },
+      "rental_bad_debt": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Uncollectible rent/bad debt amount under review."
+      }
+    },
+    "Property, possessions, assets, and debt": {
+      "principal_residence_fmv": {
+        "value": 950000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Estimated fair market value of principal residence."
+      },
+      "principal_residence_acb": {
+        "value": 620000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Adjusted cost base plus eligible improvements for principal residence."
+      },
+      "principal_residence_rental_percent": {
+        "value": 20,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Percentage of principal residence used for rental or business purposes."
+      },
+      "second_home_fmv": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Fair market value of cottage, second home, or recreational property."
+      },
+      "rental_property_fmv": {
+        "value": 650000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Fair market value of long-term/short-term rental property."
+      },
+      "commercial_property_fmv": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Commercial, industrial, mixed-use, or office property value."
+      },
+      "farmland_managed_forest_fmv": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Farm, managed forest, woodlot, or resource land value."
+      },
+      "vacant_development_land_fmv": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Vacant land, development land, or assembly parcel value."
+      },
+      "foreign_real_estate_cost": {
+        "value": 180000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Cost amount of foreign real estate for Canadian reporting and T1135 review."
+      },
+      "personal_use_property_value": {
+        "value": 40000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Household goods, personal vehicles, furniture, electronics, and recreational items."
+      },
+      "listed_personal_property_value": {
+        "value": 15000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Art, jewellery, coins, stamps, rare books, and listed personal property."
+      },
+      "vehicles_value": {
+        "value": 38000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Vehicles, RVs, trailers, motorcycles, or collectible vehicles."
+      },
+      "boats_aircraft_value": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Boats, yachts, or aircraft value including luxury-tax review where applicable."
+      },
+      "tools_equipment_value": {
+        "value": 42000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Tools, appliances, machinery, computers, fixtures, shelving, and business/rental equipment."
+      },
+      "inventory_value": {
+        "value": 16000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Inventory and goods for resale at year-end."
+      },
+      "precious_metals_value": {
+        "value": 12000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Gold, silver, bullion, gemstones, watches, and high-value collectibles."
+      },
+      "canadian_cash_deposits": {
+        "value": 55000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Chequing, savings, HISA, GIC, and term-deposit balances in Canada."
+      },
+      "foreign_cash_deposits": {
+        "value": 25000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Foreign bank and brokerage cash balances."
+      },
+      "taxable_brokerage_value": {
+        "value": 240000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Non-registered securities and investment account market value."
+      },
+      "private_company_shares_value": {
+        "value": 120000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Private corporation, holding company, QSBC, or professional corporation shares."
+      },
+      "partnership_interest_value": {
+        "value": 70000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Partnership, LP, JV, or syndication capital value."
+      },
+      "crypto_assets_value": {
+        "value": 18000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Crypto, NFTs, stablecoins, and digital asset market value."
+      },
+      "life_insurance_cash_value": {
+        "value": 30000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Cash value of life insurance or investment insurance products."
+      },
+      "total_debt": {
+        "value": 760000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Total personal, mortgage, business, and investment debt."
+      },
+      "mortgage_debt": {
+        "value": 595000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Total mortgage debt outstanding."
+      },
+      "investment_loan_balance": {
+        "value": 70000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Debt used for investment/leverage strategies."
+      },
+      "business_loan_balance": {
+        "value": 45000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Business debt and credit facilities."
+      }
+    },
+    "Investment accounts, purchases, and procurement": {
+      "rrsp_room": {
+        "value": 28000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Available RRSP deduction/contribution room."
+      },
+      "rrsp_balance": {
+        "value": 180000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "RRSP market value."
+      },
+      "spousal_rrsp_balance": {
+        "value": 40000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Spousal/common-law partner RRSP value."
+      },
+      "tfsa_room": {
+        "value": 15000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Available TFSA contribution room."
+      },
+      "tfsa_balance": {
+        "value": 85000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "TFSA market value."
+      },
+      "fhsa_room": {
+        "value": 8000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Available FHSA contribution room."
+      },
+      "fhsa_balance": {
+        "value": 12000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "FHSA market value."
+      },
+      "resp_balance": {
+        "value": 30000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "RESP market value where client is subscriber or household-level planning includes education savings."
+      },
+      "rdsp_balance": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "RDSP value for client/dependant where applicable."
+      },
+      "rpp_pension_adjustment": {
+        "value": 9500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Pension adjustment affecting RRSP room."
+      },
+      "locked_in_account_balance": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "LIRA/LIF/locked-in RRSP/RRIF value."
+      },
+      "margin_account_value": {
+        "value": 60000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Margin or leveraged investment account value."
+      },
+      "corporate_investment_account_value": {
+        "value": 90000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Investments held by a corporation, holding company, or professional corporation."
+      },
+      "trust_estate_account_value": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Trust, estate, bare trust, in-trust-for, or fiduciary account value."
+      },
+      "rrsp_contribution_current_year": {
+        "value": 18000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Current-year RRSP contribution being tested in strategy candidates."
+      },
+      "tfsa_contribution_current_year": {
+        "value": 6500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Current-year TFSA contribution being tested in strategy candidates."
+      },
+      "fhsa_contribution_current_year": {
+        "value": 8000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Current-year FHSA contribution being tested in strategy candidates."
+      },
+      "resp_contribution_current_year": {
+        "value": 2500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Current-year RESP contribution being tested."
+      },
+      "rdsp_contribution_current_year": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Current-year RDSP contribution being tested."
+      },
+      "purchased_canadian_shares": {
+        "value": 15000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Amount of Canadian public shares purchased in taxable/registered accounts."
+      },
+      "purchased_foreign_shares": {
+        "value": 10000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Amount of U.S./foreign shares or ADRs purchased."
+      },
+      "purchased_etf_mf_reit": {
+        "value": 25000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Amount of ETFs, mutual funds, segregated funds, REITs, or income funds purchased."
+      },
+      "purchased_bonds_gics": {
+        "value": 20000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Amount of GICs, bonds, debentures, T-bills, or fixed-income securities purchased."
+      },
+      "purchased_options_derivatives": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Amount or exposure for options, warrants, futures, swaps, or structured notes."
+      },
+      "purchased_private_equity": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Private-company shares, start-up equity, angel investments, or QSBC-type purchases."
+      },
+      "purchased_partnership_units": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Partnership, limited partnership, syndication, or JV units purchased."
+      },
+      "purchased_private_debt": {
+        "value": 15000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Private loans, notes, mortgage receivables, MICs, or vendor-take-back debt."
+      },
+      "purchased_crypto": {
+        "value": 2000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Crypto-assets, stablecoins, NFTs, staking/mining assets, or DeFi positions purchased."
+      },
+      "purchased_precious_metals": {
+        "value": 5000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Precious metals, commodities, or collectibles purchased for investment."
+      },
+      "purchased_annuity_insurance": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Segregated fund, annuity, cash-value insurance, or foreign life policy purchase."
+      },
+      "real_estate_purchase_price": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Purchase price of real estate, land, construction, or pre-construction asset."
+      },
+      "land_transfer_tax_paid": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Ontario/Municipal land transfer tax paid on acquisition."
+      },
+      "renovation_capex": {
+        "value": 25000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Capital renovation, improvement, development, or construction procurement."
+      },
+      "business_equipment_purchases": {
+        "value": 18000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Business equipment, vehicles, tools, computers, software, or leasehold improvements purchased."
+      },
+      "vehicle_purchase_business_percent": {
+        "value": 60,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Business-use percentage of vehicle purchase or lease."
+      },
+      "inventory_purchases": {
+        "value": 20000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Inventory, raw materials, goods for resale, repair parts, or farm inventory purchased."
+      },
+      "imported_goods_value": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Value of imported goods requiring customs/duty/GST/HST review."
+      },
+      "foreign_services_purchased": {
+        "value": 0,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Foreign vendor, non-resident contractor, or cross-border service procurement."
+      },
+      "supplier_gst_hst_verified": {
+        "value": "yes",
+        "type": "categorical",
+        "allowed_values": "yes, no, not_applicable, unknown",
+        "description": "Whether supplier GST/HST number/invoice validity has been verified for ITCs."
+      }
+    },
+    "KPIs, KRIs, and model outputs": {
+      "gst_hst_net_tax": {
+        "value": 12500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Net GST/HST collectible/remittable or refundable position for the modelled period."
+      },
+      "payroll_remittances_due": {
+        "value": 8200,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Payroll source deductions and employer obligations projected or due."
+      },
+      "audit_risk_score": {
+        "value": 0.38,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Modelled risk score based on data quality, transaction complexity, and CRA/CPA review flags."
+      },
+      "compliance_gate_status": {
+        "value": "review_required",
+        "type": "categorical",
+        "allowed_values": "pass, review_required, blocked, incomplete_data",
+        "description": "Status before strategy can be presented to client."
+      },
+      "liquidity_ratio": {
+        "value": 1.8,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Liquid assets divided by short-term obligations and required cash reserve."
+      },
+      "debt_service_ratio": {
+        "value": 0.34,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Debt service burden relative to income/cash flow."
+      },
+      "risk_tolerance_score": {
+        "value": 3,
+        "type": "integer",
+        "allowed_values": null,
+        "description": "Client risk tolerance on a 1-5 scale."
+      },
+      "expected_total_tax_next_year": {
+        "value": 68500,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Projected total taxes and remittances for the next tax year under baseline or selected strategy."
+      },
+      "expected_after_tax_net_worth_next_year": {
+        "value": 898000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Projected after-tax net worth for the next tax year."
+      },
+      "expected_after_tax_net_worth_year3": {
+        "value": 1030000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Projected after-tax net worth at first three-year horizon."
+      },
+      "expected_after_tax_net_worth_year6": {
+        "value": 1240000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Projected after-tax net worth at six-year horizon."
+      },
+      "expected_after_tax_net_worth_year9": {
+        "value": 1490000,
+        "type": "numeric",
+        "allowed_values": null,
+        "description": "Projected after-tax net worth at nine-year horizon."
+      },
+      "recommended_strategy_id": {
+        "value": "GA-N2-Pareto-014",
+        "type": "string",
+        "allowed_values": null,
+        "description": "Identifier for selected candidate strategy from evolutionary/AI pipeline."
+      },
+      "planning_priority_class": {
+        "value": "balanced_growth",
+        "type": "categorical",
+        "allowed_values": "tax_reduction, balanced_growth, liquidity_protection, retirement_income, estate_value, debt_reduction, compliance_first",
+        "description": "Optional supervised-learning target label for training or evaluation."
+      }
+    }
+  }
+}

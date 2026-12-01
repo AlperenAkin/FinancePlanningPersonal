@@ -1,0 +1,97 @@
+{
+  "case_count": 100,
+  "completed_cases": 100,
+  "case_types": {
+    "high_income": 20,
+    "limited_room": 20,
+    "low_income": 20,
+    "no_gains": 20,
+    "ordinary": 20
+  },
+  "tax_years": {
+    "2023": 25,
+    "2024": 25,
+    "2025": 25,
+    "2026": 25
+  },
+  "search_settings": {
+    "population": 24,
+    "generations": 12,
+    "investment_seed_population": 12,
+    "investment_seed_generations": 5,
+    "seed": 20261020,
+    "two_runs_per_case": true,
+    "objectives": [
+      "minimize_current_year_tax",
+      "maximize_projected_gain"
+    ],
+    "minimum_cash_reserve": 0
+  },
+  "total_distinct_evaluations_checked": 36187,
+  "instrument_scenarios_checked": 100,
+  "instrument_risk_score_coverage": {
+    "1": 20,
+    "2": 20,
+    "3": 20,
+    "4": 20,
+    "5": 20
+  },
+  "common_catalog_filter_cases_checked": 100,
+  "common_catalog_projection_cases_checked": 100,
+  "common_catalog_no_eligible_cases": 0,
+  "account_risk_profile_cases_checked": 100,
+  "account_risk_profile_coverage": {
+    "RRSP": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    },
+    "FHSA": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    },
+    "TFSA": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    }
+  },
+  "account_risk_empty_eligible_sets": {
+    "RRSP": 0,
+    "FHSA": 0,
+    "TFSA": 0
+  },
+  "full_pipeline_cases_checked": 100,
+  "historical_asset_allocation_searches": 156,
+  "historical_asset_searches_completed": 156,
+  "historical_asset_searches_skipped_no_eligible_funds": 0,
+  "historical_asset_allocation_evaluations": 4749,
+  "historical_asset_pipeline_settings": {
+    "lookback_months": 60,
+    "simulations": 200,
+    "population": 8,
+    "generations": 4,
+    "currency": "CAD",
+    "plan": "best_projected_gain"
+  },
+  "instrument_model_scope": "Each case screens the fictional example catalog and common real-symbol catalog. Common-catalog projections use synthetic, per-case return assumptions (including an illustrative fixed-rate GIC assumption); these checks are separate from combined NSGA-II and are not market forecasts.",
+  "account_risk_model_scope": "Each synthetic case assigns independent RRSP, FHSA, and TFSA risk-grade ceilings and validates eligible CAD ETF/GIC sets. The full pipeline runs the portfolio allocation NSGA-II for each funded account with eligible assets; ETFs use historical-bootstrap returns and the illustrative GIC uses its stated fixed-rate scenario.",
+  "elapsed_seconds": 88.67,
+  "seeded_better_tax_cases": 0,
+  "seeded_worse_tax_cases": 3,
+  "seeded_better_gain_cases": 14,
+  "seeded_worse_gain_cases": 8,
+  "issue_count": 0,
+  "issues": [],
+  "warning_count": 0,
+  "warning_case_count": 0,
+  "warnings": [],
+  "interpretation": "Checks internal arithmetic and constraints only. Warnings flag loss use with no modeled current-year tax benefit. No external tax-law validation, market forecast validation, or proof of global optimality."
+}

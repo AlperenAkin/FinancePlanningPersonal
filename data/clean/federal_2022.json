@@ -1,0 +1,73 @@
+{
+  "jurisdiction": "CA-federal",
+  "tax_year": 2022,
+  "capital_gains_inclusion_rate": 0.5,
+  "brackets": [
+    {
+      "from": 0,
+      "to": 50197,
+      "rate": 0.15
+    },
+    {
+      "from": 50197,
+      "to": 100392,
+      "rate": 0.205
+    },
+    {
+      "from": 100392,
+      "to": 155625,
+      "rate": 0.26
+    },
+    {
+      "from": 155625,
+      "to": 221708,
+      "rate": 0.29
+    },
+    {
+      "from": 221708,
+      "to": null,
+      "rate": 0.33
+    }
+  ],
+  "credit_rate": 0.15,
+  "basic_personal_amount": {
+    "max": 14398,
+    "min": 12719,
+    "phase_out_start": 155625,
+    "phase_out_end": 221708,
+    "note": "Max applies at or below phase_out_start; phases linearly down to min at phase_out_end."
+  },
+  "other_amounts": null,
+  "notes": [
+    "BPA minimum $12,719 is from a payroll vendor page (Sparkrock) - UNVERIFIED; confirm in the 2022 T1 General package. Other 2022 credit amounts not collected (CRA indexation page starts at 2023)."
+  ],
+  "sources": [
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "https://support.sparkrock.com/en/support/solutions/articles/8000118068-2022-payroll-tax-update-canada",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  ],
+  "payroll": {
+    "cpp": {
+      "max_pensionable_earnings": 64900,
+      "basic_exemption": 3500,
+      "max_contributory_earnings": 61400,
+      "rate": 0.057,
+      "employee_max": 3499.8
+    },
+    "cpp2": null,
+    "ei_standard": {
+      "max_insurable_earnings": 60300,
+      "rate": 0.0158,
+      "employee_max": 952.74
+    },
+    "ei_quebec": {
+      "max_insurable_earnings": 60300,
+      "rate": 0.012,
+      "employee_max": 723.6
+    },
+    "note": "Reference copy of CRA CPP/CPP2/EI figures. Residents outside Quebec use cpp, cpp2 and ei_standard; Quebec residents use QPP/QPIP (see quebec file) and ei_quebec. Employer premium = 1.4 x employee premium."
+  }
+}

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finance Planner</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+<header><b>Finance Planner</b><span>CSI 4900</span></header>
+<main><h1>Plan workspace</h1><div class="layout">
+<form id="form"><fieldset id="controls" disabled><legend>Scenario</legend>
+<label>Example case<select id="case"></select></label>
+<div id="fields"></div>
+<label>Plan for portfolio search<select id="plan"><option value="best_projected_gain">Highest projected gain</option><option value="best_tax">Lowest estimated tax</option></select></label>
+<button>Run optimizer</button></fieldset></form>
+<section aria-labelledby="heading"><h2 id="heading">Plan results</h2><p id="status" role="status">Loading examples…</p><div id="results"></div></section>
+</div></main></html>

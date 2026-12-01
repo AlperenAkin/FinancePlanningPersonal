@@ -1,0 +1,89 @@
+{
+  "jurisdiction": "CA-ON",
+  "tax_year": 2022,
+  "brackets": [
+    {
+      "from": 0,
+      "to": 46226,
+      "rate": 0.0505
+    },
+    {
+      "from": 46226,
+      "to": 92454,
+      "rate": 0.0915
+    },
+    {
+      "from": 92454,
+      "to": 150000,
+      "rate": 0.1116
+    },
+    {
+      "from": 150000,
+      "to": 220000,
+      "rate": 0.1216
+    },
+    {
+      "from": 220000,
+      "to": null,
+      "rate": 0.1316
+    }
+  ],
+  "credit_rate": 0.0505,
+  "basic_personal_amount": 11141,
+  "surtax": [
+    {
+      "applies_to": "basic_ontario_tax",
+      "threshold": 4991,
+      "rate": 0.2
+    },
+    {
+      "applies_to": "basic_ontario_tax",
+      "threshold": 6387,
+      "rate": 0.36,
+      "note": "additional to the 20% (56% combined above this threshold)"
+    }
+  ],
+  "tax_reduction_basic": 257,
+  "health_premium": {
+    "applies_if_taxable_income_exceeds": 20000,
+    "max": 900,
+    "schedule": [
+      {"from": 20000, "to": 36000, "base": 0, "rate": 0.06, "cap": 300},
+      {"from": 36000, "to": 48000, "base": 300, "rate": 0.06, "cap": 450},
+      {"from": 48000, "to": 72000, "base": 450, "rate": 0.25, "cap": 600},
+      {"from": 72000, "to": 200000, "base": 600, "rate": 0.25, "cap": 750},
+      {"from": 200000, "to": null, "base": 750, "rate": 0.25, "cap": 900}
+    ]
+  },
+  "verification_status": {
+    "brackets": "verified - CRA official page",
+    "basic_personal_amount": "verified - Ontario Data Catalogue (official)",
+    "surtax": "verified - Ontario Data Catalogue (official)",
+    "health_premium": "verified - CRA Ontario payroll deductions tables",
+    "payroll": "verified - CRA official pages"
+  },
+  "sources": [
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+    "https://data.ontario.ca/datastore/dump/1ee6b3a7-c357-46c2-8aef-27f10ed7126e?format=json",
+    "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  ],
+  "payroll": {
+    "cpp": {
+      "max_pensionable_earnings": 64900,
+      "basic_exemption": 3500,
+      "max_contributory_earnings": 61400,
+      "rate": 0.057,
+      "employee_max": 3499.8
+    },
+    "cpp2": null,
+    "ei": {
+      "max_insurable_earnings": 60300,
+      "rate": 0.0158,
+      "employee_max": 952.74
+    },
+    "note": "Employer premium = 1.4 x employee premium."
+  }
+}

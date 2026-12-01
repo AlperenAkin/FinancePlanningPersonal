@@ -1,0 +1,74 @@
+{
+  "jurisdiction": "CA-QC",
+  "tax_year": 2026,
+  "brackets": [
+    {
+      "from": 0,
+      "to": 54345,
+      "rate": 0.14
+    },
+    {
+      "from": 54345,
+      "to": 108680,
+      "rate": 0.19
+    },
+    {
+      "from": 108680,
+      "to": 132245,
+      "rate": 0.24
+    },
+    {
+      "from": 132245,
+      "to": null,
+      "rate": 0.2575
+    }
+  ],
+  "credit_rate": 0.14,
+  "basic_personal_amount": 18952,
+  "other_amounts": {
+    "age_amount": 3986,
+    "retirement_income_amount": 3541,
+    "living_alone_amount": 2172,
+    "other_dependants_amount": 5684,
+    "reduction_threshold": 42955,
+    "deduction_for_workers_max": 1450
+  },
+  "federal_abatement_rate": 0.165,
+  "federal_abatement_note": "Quebec residents get a 16.5% reduction of basic federal tax (applied after the federal BPA credit). Use the same federal_YYYY.json then apply this.",
+  "payroll": {
+    "qpp": {
+      "max_pensionable_earnings": 74600,
+      "basic_exemption": 3500,
+      "rate": 0.063,
+      "employee_max": 4479.3,
+      "qpp2": {
+        "additional_max_pensionable_earnings": 85000,
+        "rate": 0.04,
+        "employee_max": 416
+      }
+    },
+    "qpip": {
+      "max_insurable_earnings": 103000,
+      "employee_rate": 0.0043
+    },
+    "note": "Quebec residents pay QPP (not CPP) and QPIP, plus EI at the reduced Quebec rate. Employer premium = 1.4 x employee premium.",
+    "ei": {
+      "max_insurable_earnings": 68900,
+      "rate": 0.013,
+      "employee_max": 895.7
+    }
+  },
+  "surtax": null,
+  "health_premium": null,
+  "verification_status": {
+    "brackets": "verified - Revenu Quebec (official)",
+    "basic_personal_amount": "verified - Revenu Quebec (official)",
+    "other_amounts": "verified - Revenu Quebec (official)",
+    "payroll": "verified - Revenu Quebec (official)",
+    "ei": "verified - CRA official page"
+  },
+  "sources": [
+    "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/employers-principal-changes-for-2026/",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  ]
+}

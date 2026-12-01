@@ -1,0 +1,24 @@
+[
+  {
+    "symbol": "DEMO",
+    "name": "Synthetic test instrument",
+    "instrument_type": "ETF",
+    "risk_score": 3,
+    "historical_metrics": {
+      "symbol": "DEMO",
+      "currency": "USD",
+      "source_name": "Synthetic unit-test fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-04",
+      "history_start": "2020-01-01",
+      "history_end": "2025-01-01",
+      "monthly_observations": 61,
+      "price_basis": "monthly_adjusted_total_return_level",
+      "total_return_1y": 0.1,
+      "cagr_3y": 0.1,
+      "cagr_5y": 0.1,
+      "annualized_volatility_5y": 0.2,
+      "max_drawdown_5y": -0.3
+    }
+  }
+]

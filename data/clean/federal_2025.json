@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "CA-federal",
+  "tax_year": 2025,
+  "capital_gains_inclusion_rate": 0.5,
+  "brackets": [
+    {
+      "from": 0,
+      "to": 57375,
+      "rate": 0.145
+    },
+    {
+      "from": 57375,
+      "to": 114750,
+      "rate": 0.205
+    },
+    {
+      "from": 114750,
+      "to": 177882,
+      "rate": 0.26
+    },
+    {
+      "from": 177882,
+      "to": 253414,
+      "rate": 0.29
+    },
+    {
+      "from": 253414,
+      "to": null,
+      "rate": 0.33
+    }
+  ],
+  "credit_rate": 0.145,
+  "basic_personal_amount": {
+    "max": 16129,
+    "min": 14538,
+    "phase_out_start": 177882,
+    "phase_out_end": 253414,
+    "note": "Max applies at or below phase_out_start; phases linearly down to min at phase_out_end."
+  },
+  "other_amounts": {
+    "canada_employment_amount_max": 1471,
+    "age_amount": 9028,
+    "age_amount_net_income_threshold": 45522,
+    "disability_amount": 10138,
+    "tfsa_annual_limit": 7000,
+    "oas_repayment_threshold": 93454
+  },
+  "notes": [
+    "The lowest federal rate was reduced from 15% to 14% on July 1, 2025, making 14.5% the full-year rate. Certain non-refundable credits over the first bracket threshold may require the separate top-up tax credit; this is outside the current engine scope."
+  ],
+  "sources": [
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-your-return/deductions-credits-expenses/line-34990-top-up-tax-credit.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  ],
+  "payroll": {
+    "cpp": {
+      "max_pensionable_earnings": 71300,
+      "basic_exemption": 3500,
+      "max_contributory_earnings": 67800,
+      "rate": 0.0595,
+      "employee_max": 4034.1
+    },
+    "cpp2": {
+      "additional_max_pensionable_earnings": 81200,
+      "rate": 0.04,
+      "employee_max": 396.0
+    },
+    "ei_standard": {
+      "max_insurable_earnings": 65700,
+      "rate": 0.0164,
+      "employee_max": 1077.48
+    },
+    "ei_quebec": {
+      "max_insurable_earnings": 65700,
+      "rate": 0.0131,
+      "employee_max": 860.67
+    },
+    "note": "Reference copy of CRA CPP/CPP2/EI figures. Residents outside Quebec use cpp, cpp2 and ei_standard; Quebec residents use QPP/QPIP (see quebec file) and ei_quebec. Employer premium = 1.4 x employee premium."
+  }
+}

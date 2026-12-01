@@ -1,0 +1,93 @@
+{
+  "client_id": "SIM-ONT-0001",
+
+  "fixed_data": {
+    "tax_year": 2026,
+    "province": "Ontario",
+    "residency_status": "resident",
+
+    "age": 45,
+    "marital_status": "married",
+    "spouse_net_income": 62000,
+
+    "income": {
+      "employment_income": 118000,
+      "bonus_income": 15000,
+      "commission_income": 10000,
+      "interest_income": 6200,
+      "eligible_dividends": 9500,
+      "other_than_eligible_dividends": 3000,
+      "capital_gains_realized": 24000
+    },
+
+    "deductions_and_credits": {
+      "medical_expenses": 4500,
+      "professional_dues": 1500,
+      "employment_expenses": 2500,
+      "donations": 3000,
+      "tuition_amount": 0,
+      "student_loan_interest": 0
+    },
+
+    "tax_resources": {
+      "rrsp_room": 28000,
+      "fhsa_room": 8000,
+      "capital_losses_available": 6000,
+      "available_cash_for_tax_actions": 25000
+    }
+  },
+
+  "optimization_variables": {
+    "rrsp_contribution": {
+      "min": 0,
+      "max": 28000,
+      "step": 500
+    },
+
+    "fhsa_contribution": {
+      "min": 0,
+      "max": 8000,
+      "step": 500
+    },
+
+    "capital_losses_used": {
+      "min": 0,
+      "max": 6000,
+      "step": 500
+    }
+  },
+
+  "output": {
+    "baseline": {
+      "gross_income": null,
+      "net_income": null,
+      "taxable_income": null,
+      "federal_tax": null,
+      "ontario_tax": null,
+      "total_tax": null
+    },
+
+    "optimized": {
+      "rrsp_contribution": null,
+      "fhsa_contribution": null,
+      "capital_losses_used": null,
+
+      "gross_income": null,
+      "net_income": null,
+      "taxable_income": null,
+
+      "federal_tax": null,
+      "ontario_tax": null,
+      "total_tax": null,
+
+      "tax_savings": null,
+      "cash_used": null,
+      "cash_remaining": null
+    },
+
+    "constraints": {
+      "valid_strategy": null,
+      "violations": []
+    }
+  }
+}

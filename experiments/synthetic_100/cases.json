@@ -1,0 +1,4902 @@
+[
+  {
+    "id": "case_001",
+    "type": "ordinary",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 149000,
+      "interest_income": 3750,
+      "realized_capital_gains": 10000,
+      "rrsp_room": 1500,
+      "fhsa_room": 7500,
+      "prior_loss_balance": 1000,
+      "available_cash": 34000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 10000,
+      "tfsa_return": 0.06,
+      "non_registered_limit": 13000,
+      "non_registered_price_return": -0.11,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.3,
+        "XBB": -0.12,
+        "QQQ": 0.05,
+        "VFV": -0.15,
+        "TEC": -0.12,
+        "XEQT": 0.25,
+        "AAPL": -0.24,
+        "MSFT": 0.12,
+        "NVDA": -0.18,
+        "AMZN": 0.35
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_002",
+    "type": "low_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 5000,
+      "interest_income": 1000,
+      "realized_capital_gains": 1500,
+      "rrsp_room": 1500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 2500,
+      "available_cash": 8500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.07,
+      "fhsa_return": 0.13
+    },
+    "investment": {
+      "tfsa_room": 23500,
+      "tfsa_return": -0.02,
+      "non_registered_limit": 29500,
+      "non_registered_price_return": 0.11,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.34,
+        "XBB": 0.05,
+        "QQQ": -0.17,
+        "VFV": 0.07,
+        "TEC": 0.23,
+        "XEQT": 0.14,
+        "AAPL": -0.07,
+        "MSFT": -0.22,
+        "NVDA": 0.27,
+        "AMZN": -0.11
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_003",
+    "type": "high_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 273000,
+      "interest_income": 500,
+      "realized_capital_gains": 20000,
+      "rrsp_room": 22500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 8000,
+      "available_cash": 15500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.04,
+      "fhsa_return": 0.04
+    },
+    "investment": {
+      "tfsa_room": 6500,
+      "tfsa_return": 0.04,
+      "non_registered_limit": 20500,
+      "non_registered_price_return": -0.05,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.31,
+        "XBB": -0.23,
+        "QQQ": 0.28,
+        "VFV": -0.01,
+        "TEC": 0.13,
+        "XEQT": -0.09,
+        "AAPL": 0.13,
+        "MSFT": 0.25,
+        "NVDA": -0.22,
+        "AMZN": 0.15
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_004",
+    "type": "no_gains",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 53000,
+      "interest_income": 750,
+      "realized_capital_gains": 0,
+      "rrsp_room": 6000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 6000,
+      "available_cash": 5000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.12,
+      "fhsa_return": -0.04
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": 0.07,
+      "non_registered_limit": 46000,
+      "non_registered_price_return": 0.1,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.1,
+        "XBB": -0.24,
+        "QQQ": -0.12,
+        "VFV": 0.14,
+        "TEC": -0.23,
+        "XEQT": 0.07,
+        "AAPL": -0.19,
+        "MSFT": 0.09,
+        "NVDA": 0.27,
+        "AMZN": 0.24
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_005",
+    "type": "limited_room",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 73000,
+      "interest_income": 1500,
+      "realized_capital_gains": 12500,
+      "rrsp_room": 2500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 4500,
+      "available_cash": 15000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.15,
+      "fhsa_return": 0.05
+    },
+    "investment": {
+      "tfsa_room": 1000,
+      "tfsa_return": 0.04,
+      "non_registered_limit": 6500,
+      "non_registered_price_return": 0.14,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.03,
+        "XBB": 0.29,
+        "QQQ": 0.16,
+        "VFV": -0.16,
+        "TEC": 0.28,
+        "XEQT": -0.11,
+        "AAPL": -0.06,
+        "MSFT": -0.19,
+        "NVDA": 0.03,
+        "AMZN": -0.09
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_006",
+    "type": "ordinary",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 77000,
+      "interest_income": 500,
+      "realized_capital_gains": 500,
+      "rrsp_room": 23000,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 5500,
+      "available_cash": 6000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.05,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 3500,
+      "tfsa_return": 0.1,
+      "non_registered_limit": 40500,
+      "non_registered_price_return": -0.04,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.21,
+        "XBB": 0.34,
+        "QQQ": 0.24,
+        "VFV": 0.18,
+        "TEC": 0.07,
+        "XEQT": 0.32,
+        "AAPL": 0.04,
+        "MSFT": -0.09,
+        "NVDA": -0.15,
+        "AMZN": -0.01
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_007",
+    "type": "low_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 36000,
+      "interest_income": 2750,
+      "realized_capital_gains": 2000,
+      "rrsp_room": 8500,
+      "fhsa_room": 4000,
+      "prior_loss_balance": 7000,
+      "available_cash": 2500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.11,
+      "fhsa_return": 0.04
+    },
+    "investment": {
+      "tfsa_room": 17000,
+      "tfsa_return": 0.12,
+      "non_registered_limit": 14000,
+      "non_registered_price_return": 0.09,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.35,
+        "XBB": 0.02,
+        "QQQ": 0.04,
+        "VFV": -0.14,
+        "TEC": -0.21,
+        "XEQT": -0.05,
+        "AAPL": 0.13,
+        "MSFT": 0.21,
+        "NVDA": 0.26,
+        "AMZN": -0.01
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_008",
+    "type": "high_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 216000,
+      "interest_income": 2000,
+      "realized_capital_gains": 40000,
+      "rrsp_room": 29000,
+      "fhsa_room": 7500,
+      "prior_loss_balance": 7500,
+      "available_cash": 38000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.07,
+      "fhsa_return": 0.11
+    },
+    "investment": {
+      "tfsa_room": 2500,
+      "tfsa_return": 0.02,
+      "non_registered_limit": 35500,
+      "non_registered_price_return": 0.09,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.07,
+        "XBB": 0.3,
+        "QQQ": 0.06,
+        "VFV": -0.12,
+        "TEC": 0.06,
+        "XEQT": 0.07,
+        "AAPL": -0.22,
+        "MSFT": 0.34,
+        "NVDA": 0.22,
+        "AMZN": -0.21
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_009",
+    "type": "no_gains",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 36000,
+      "interest_income": 1000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 19500,
+      "fhsa_room": 0,
+      "prior_loss_balance": 6500,
+      "available_cash": 16500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.01,
+      "fhsa_return": 0.05
+    },
+    "investment": {
+      "tfsa_room": 25000,
+      "tfsa_return": 0.1,
+      "non_registered_limit": 31000,
+      "non_registered_price_return": 0.09,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.15,
+        "XBB": -0.05,
+        "QQQ": 0.07,
+        "VFV": 0.07,
+        "TEC": 0.2,
+        "XEQT": 0.04,
+        "AAPL": -0.13,
+        "MSFT": 0.05,
+        "NVDA": 0.24,
+        "AMZN": -0.06
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_010",
+    "type": "limited_room",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 125000,
+      "interest_income": 3250,
+      "realized_capital_gains": 24000,
+      "rrsp_room": 2000,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 7500,
+      "available_cash": 8000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.15,
+      "fhsa_return": 0.09
+    },
+    "investment": {
+      "tfsa_room": 500,
+      "tfsa_return": -0.08,
+      "non_registered_limit": 3000,
+      "non_registered_price_return": -0.12,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.22,
+        "XBB": -0.25,
+        "QQQ": -0.25,
+        "VFV": -0.05,
+        "TEC": 0.24,
+        "XEQT": 0.12,
+        "AAPL": 0.19,
+        "MSFT": -0.11,
+        "NVDA": 0.07,
+        "AMZN": -0.16
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_011",
+    "type": "ordinary",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 150000,
+      "interest_income": 250,
+      "realized_capital_gains": 11000,
+      "rrsp_room": 16000,
+      "fhsa_room": 5500,
+      "prior_loss_balance": 6500,
+      "available_cash": 25000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.07,
+      "fhsa_return": -0.05
+    },
+    "investment": {
+      "tfsa_room": 17000,
+      "tfsa_return": -0.01,
+      "non_registered_limit": 6000,
+      "non_registered_price_return": -0.06,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.09,
+        "XBB": 0.07,
+        "QQQ": -0.01,
+        "VFV": 0.03,
+        "TEC": -0.08,
+        "XEQT": 0.25,
+        "AAPL": 0.24,
+        "MSFT": 0.28,
+        "NVDA": 0.03,
+        "AMZN": 0.26
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_012",
+    "type": "low_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 10000,
+      "interest_income": 2750,
+      "realized_capital_gains": 5000,
+      "rrsp_room": 1000,
+      "fhsa_room": 3000,
+      "prior_loss_balance": 7500,
+      "available_cash": 5000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.03,
+      "fhsa_return": 0.13
+    },
+    "investment": {
+      "tfsa_room": 6500,
+      "tfsa_return": -0.08,
+      "non_registered_limit": 29500,
+      "non_registered_price_return": 0.02,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.09,
+        "XBB": 0.12,
+        "QQQ": -0.2,
+        "VFV": -0.05,
+        "TEC": 0.16,
+        "XEQT": -0.15,
+        "AAPL": 0.17,
+        "MSFT": -0.07,
+        "NVDA": -0.01,
+        "AMZN": 0.28
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_013",
+    "type": "high_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 278000,
+      "interest_income": 4000,
+      "realized_capital_gains": 27000,
+      "rrsp_room": 30000,
+      "fhsa_room": 2500,
+      "prior_loss_balance": 6500,
+      "available_cash": 12000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.02,
+      "fhsa_return": -0.05
+    },
+    "investment": {
+      "tfsa_room": 4500,
+      "tfsa_return": -0.07,
+      "non_registered_limit": 4000,
+      "non_registered_price_return": 0.18,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.04,
+        "XBB": -0.06,
+        "QQQ": -0.22,
+        "VFV": -0.17,
+        "TEC": 0.29,
+        "XEQT": 0.3,
+        "AAPL": 0.2,
+        "MSFT": 0.15,
+        "NVDA": 0.11,
+        "AMZN": 0.31
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_014",
+    "type": "no_gains",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 33000,
+      "interest_income": 1000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 18500,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 5500,
+      "available_cash": 3500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.14,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 22000,
+      "tfsa_return": -0.07,
+      "non_registered_limit": 42500,
+      "non_registered_price_return": 0.01,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.27,
+        "XBB": 0.32,
+        "QQQ": 0.18,
+        "VFV": 0.29,
+        "TEC": 0.23,
+        "XEQT": -0.1,
+        "AAPL": 0.22,
+        "MSFT": 0.35,
+        "NVDA": 0.2,
+        "AMZN": 0.32
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_015",
+    "type": "limited_room",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 66000,
+      "interest_income": 250,
+      "realized_capital_gains": 1500,
+      "rrsp_room": 2500,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 8000,
+      "available_cash": 16000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.07,
+      "fhsa_return": 0.13
+    },
+    "investment": {
+      "tfsa_room": 2500,
+      "tfsa_return": -0.03,
+      "non_registered_limit": 3000,
+      "non_registered_price_return": 0.06,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.11,
+        "XBB": -0.12,
+        "QQQ": -0.13,
+        "VFV": 0.2,
+        "TEC": 0.13,
+        "XEQT": -0.08,
+        "AAPL": -0.21,
+        "MSFT": -0.16,
+        "NVDA": 0.28,
+        "AMZN": 0.28
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_016",
+    "type": "ordinary",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 82000,
+      "interest_income": 0,
+      "realized_capital_gains": 12500,
+      "rrsp_room": 24500,
+      "fhsa_room": 6500,
+      "prior_loss_balance": 2500,
+      "available_cash": 9500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.1,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 11500,
+      "tfsa_return": -0.05,
+      "non_registered_limit": 17000,
+      "non_registered_price_return": -0.14,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.03,
+        "XBB": 0.26,
+        "QQQ": 0.02,
+        "VFV": 0.2,
+        "TEC": 0.32,
+        "XEQT": -0.19,
+        "AAPL": -0.22,
+        "MSFT": -0.14,
+        "NVDA": 0.17,
+        "AMZN": -0.2
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_017",
+    "type": "low_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 25000,
+      "interest_income": 4500,
+      "realized_capital_gains": 3000,
+      "rrsp_room": 16500,
+      "fhsa_room": 1500,
+      "prior_loss_balance": 5500,
+      "available_cash": 9500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.01,
+      "fhsa_return": 0.08
+    },
+    "investment": {
+      "tfsa_room": 23000,
+      "tfsa_return": 0.13,
+      "non_registered_limit": 15500,
+      "non_registered_price_return": -0.11,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.08,
+        "XBB": 0.32,
+        "QQQ": -0.18,
+        "VFV": 0.14,
+        "TEC": -0.09,
+        "XEQT": -0.02,
+        "AAPL": -0.11,
+        "MSFT": 0.28,
+        "NVDA": 0.16,
+        "AMZN": -0.11
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_018",
+    "type": "high_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 236000,
+      "interest_income": 1000,
+      "realized_capital_gains": 11000,
+      "rrsp_room": 29000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 6000,
+      "available_cash": 28500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.07,
+      "fhsa_return": 0.02
+    },
+    "investment": {
+      "tfsa_room": 3000,
+      "tfsa_return": 0.06,
+      "non_registered_limit": 18500,
+      "non_registered_price_return": 0.05,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.07,
+        "XBB": 0.21,
+        "QQQ": 0.3,
+        "VFV": 0.18,
+        "TEC": -0.01,
+        "XEQT": 0.35,
+        "AAPL": -0.06,
+        "MSFT": 0.29,
+        "NVDA": 0.19,
+        "AMZN": -0.09
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_019",
+    "type": "no_gains",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 178000,
+      "interest_income": 2250,
+      "realized_capital_gains": 0,
+      "rrsp_room": 24500,
+      "fhsa_room": 7000,
+      "prior_loss_balance": 3000,
+      "available_cash": 26500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.07,
+      "fhsa_return": 0.09
+    },
+    "investment": {
+      "tfsa_room": 29500,
+      "tfsa_return": -0.05,
+      "non_registered_limit": 32000,
+      "non_registered_price_return": 0.02,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.14,
+        "XBB": 0.15,
+        "QQQ": 0.03,
+        "VFV": 0.12,
+        "TEC": -0.05,
+        "XEQT": -0.1,
+        "AAPL": 0.33,
+        "MSFT": 0.03,
+        "NVDA": -0.21,
+        "AMZN": -0.09
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_020",
+    "type": "limited_room",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 119000,
+      "interest_income": 1250,
+      "realized_capital_gains": 23000,
+      "rrsp_room": 2000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 3500,
+      "available_cash": 28000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.1,
+      "fhsa_return": 0.01
+    },
+    "investment": {
+      "tfsa_room": 500,
+      "tfsa_return": 0.14,
+      "non_registered_limit": 6000,
+      "non_registered_price_return": -0.05,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.06,
+        "XBB": 0.26,
+        "QQQ": -0.1,
+        "VFV": 0.19,
+        "TEC": 0.02,
+        "XEQT": -0.08,
+        "AAPL": -0.08,
+        "MSFT": 0.24,
+        "NVDA": -0.16,
+        "AMZN": 0.31
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_021",
+    "type": "ordinary",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 113000,
+      "interest_income": 1750,
+      "realized_capital_gains": 3000,
+      "rrsp_room": 26000,
+      "fhsa_room": 5000,
+      "prior_loss_balance": 4500,
+      "available_cash": 38500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.13,
+      "fhsa_return": -0.04
+    },
+    "investment": {
+      "tfsa_room": 25500,
+      "tfsa_return": -0.05,
+      "non_registered_limit": 28000,
+      "non_registered_price_return": 0.04,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.14,
+        "XBB": -0.15,
+        "QQQ": -0.1,
+        "VFV": -0.02,
+        "TEC": 0.27,
+        "XEQT": 0.02,
+        "AAPL": 0.13,
+        "MSFT": 0.09,
+        "NVDA": -0.05,
+        "AMZN": -0.09
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_022",
+    "type": "low_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 33000,
+      "interest_income": 3500,
+      "realized_capital_gains": 2500,
+      "rrsp_room": 16500,
+      "fhsa_room": 4000,
+      "prior_loss_balance": 4500,
+      "available_cash": 13000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.02,
+      "fhsa_return": 0.06
+    },
+    "investment": {
+      "tfsa_room": 16500,
+      "tfsa_return": 0.09,
+      "non_registered_limit": 2000,
+      "non_registered_price_return": 0.2,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.2,
+        "XBB": -0.02,
+        "QQQ": 0.26,
+        "VFV": -0.24,
+        "TEC": 0.16,
+        "XEQT": -0.01,
+        "AAPL": 0.06,
+        "MSFT": 0.06,
+        "NVDA": -0.13,
+        "AMZN": -0.23
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_023",
+    "type": "high_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 189000,
+      "interest_income": 3250,
+      "realized_capital_gains": 16500,
+      "rrsp_room": 14500,
+      "fhsa_room": 1500,
+      "prior_loss_balance": 8000,
+      "available_cash": 40000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.07,
+      "fhsa_return": 0.07
+    },
+    "investment": {
+      "tfsa_room": 11500,
+      "tfsa_return": -0.06,
+      "non_registered_limit": 48500,
+      "non_registered_price_return": -0.1,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.28,
+        "XBB": -0.22,
+        "QQQ": -0.13,
+        "VFV": -0.06,
+        "TEC": 0.16,
+        "XEQT": -0.13,
+        "AAPL": 0.28,
+        "MSFT": -0.21,
+        "NVDA": 0.35,
+        "AMZN": -0.15
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_024",
+    "type": "no_gains",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 156000,
+      "interest_income": 5000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 14000,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 7000,
+      "available_cash": 23000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.01,
+      "fhsa_return": 0.07
+    },
+    "investment": {
+      "tfsa_room": 26500,
+      "tfsa_return": -0.08,
+      "non_registered_limit": 38500,
+      "non_registered_price_return": 0.17,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.17,
+        "XBB": 0.12,
+        "QQQ": -0.25,
+        "VFV": 0.07,
+        "TEC": 0.0,
+        "XEQT": 0.29,
+        "AAPL": 0.27,
+        "MSFT": -0.24,
+        "NVDA": 0.14,
+        "AMZN": -0.16
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_025",
+    "type": "limited_room",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 160000,
+      "interest_income": 2750,
+      "realized_capital_gains": 16000,
+      "rrsp_room": 3000,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 1500,
+      "available_cash": 36000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.05,
+      "fhsa_return": 0.08
+    },
+    "investment": {
+      "tfsa_room": 500,
+      "tfsa_return": -0.02,
+      "non_registered_limit": 3000,
+      "non_registered_price_return": 0.02,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.03,
+        "XBB": 0.04,
+        "QQQ": 0.13,
+        "VFV": 0.07,
+        "TEC": -0.14,
+        "XEQT": 0.18,
+        "AAPL": 0.17,
+        "MSFT": 0.0,
+        "NVDA": 0.25,
+        "AMZN": 0.13
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_026",
+    "type": "ordinary",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 136000,
+      "interest_income": 0,
+      "realized_capital_gains": 14000,
+      "rrsp_room": 11000,
+      "fhsa_room": 3500,
+      "prior_loss_balance": 6000,
+      "available_cash": 14000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.0,
+      "fhsa_return": -0.05
+    },
+    "investment": {
+      "tfsa_room": 12000,
+      "tfsa_return": 0.12,
+      "non_registered_limit": 13000,
+      "non_registered_price_return": 0.07,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.2,
+        "XBB": 0.2,
+        "QQQ": -0.25,
+        "VFV": 0.01,
+        "TEC": -0.24,
+        "XEQT": -0.02,
+        "AAPL": 0.09,
+        "MSFT": -0.19,
+        "NVDA": 0.28,
+        "AMZN": -0.19
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_027",
+    "type": "low_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 32000,
+      "interest_income": 4500,
+      "realized_capital_gains": 1500,
+      "rrsp_room": 10500,
+      "fhsa_room": 4000,
+      "prior_loss_balance": 2000,
+      "available_cash": 0,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.1,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 7000,
+      "tfsa_return": 0.1,
+      "non_registered_limit": 43500,
+      "non_registered_price_return": 0.19,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.14,
+        "XBB": -0.06,
+        "QQQ": 0.29,
+        "VFV": 0.22,
+        "TEC": 0.33,
+        "XEQT": -0.08,
+        "AAPL": 0.09,
+        "MSFT": -0.08,
+        "NVDA": 0.0,
+        "AMZN": 0.32
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_028",
+    "type": "high_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 238000,
+      "interest_income": 750,
+      "realized_capital_gains": 12000,
+      "rrsp_room": 22500,
+      "fhsa_room": 8000,
+      "prior_loss_balance": 5000,
+      "available_cash": 49500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.04,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 6000,
+      "tfsa_return": 0.14,
+      "non_registered_limit": 49500,
+      "non_registered_price_return": 0.13,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.03,
+        "XBB": -0.21,
+        "QQQ": 0.12,
+        "VFV": 0.23,
+        "TEC": 0.32,
+        "XEQT": 0.31,
+        "AAPL": 0.34,
+        "MSFT": 0.12,
+        "NVDA": 0.28,
+        "AMZN": 0.27
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_029",
+    "type": "no_gains",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 174000,
+      "interest_income": 2000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 2500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 5000,
+      "available_cash": 29000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.06,
+      "fhsa_return": -0.08
+    },
+    "investment": {
+      "tfsa_room": 26000,
+      "tfsa_return": 0.06,
+      "non_registered_limit": 22500,
+      "non_registered_price_return": 0.04,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.25,
+        "XBB": 0.12,
+        "QQQ": -0.13,
+        "VFV": 0.19,
+        "TEC": 0.04,
+        "XEQT": 0.09,
+        "AAPL": -0.01,
+        "MSFT": 0.1,
+        "NVDA": 0.22,
+        "AMZN": 0.03
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_030",
+    "type": "limited_room",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 140000,
+      "interest_income": 3250,
+      "realized_capital_gains": 23000,
+      "rrsp_room": 2500,
+      "fhsa_room": 0,
+      "prior_loss_balance": 3000,
+      "available_cash": 37000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.14,
+      "fhsa_return": 0.01
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": 0.14,
+      "non_registered_limit": 3500,
+      "non_registered_price_return": 0.0,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.04,
+        "XBB": 0.34,
+        "QQQ": 0.1,
+        "VFV": -0.01,
+        "TEC": -0.13,
+        "XEQT": 0.0,
+        "AAPL": -0.13,
+        "MSFT": 0.3,
+        "NVDA": -0.23,
+        "AMZN": 0.25
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_031",
+    "type": "ordinary",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 63000,
+      "interest_income": 0,
+      "realized_capital_gains": 4500,
+      "rrsp_room": 23000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 3000,
+      "available_cash": 28000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.04,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 27500,
+      "tfsa_return": -0.09,
+      "non_registered_limit": 21500,
+      "non_registered_price_return": -0.12,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.09,
+        "XBB": 0.35,
+        "QQQ": 0.13,
+        "VFV": 0.05,
+        "TEC": -0.23,
+        "XEQT": 0.23,
+        "AAPL": -0.25,
+        "MSFT": 0.18,
+        "NVDA": 0.23,
+        "AMZN": 0.21
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_032",
+    "type": "low_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 19000,
+      "interest_income": 4750,
+      "realized_capital_gains": 500,
+      "rrsp_room": 6000,
+      "fhsa_room": 8000,
+      "prior_loss_balance": 0,
+      "available_cash": 13500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": 0.08
+    },
+    "investment": {
+      "tfsa_room": 24500,
+      "tfsa_return": -0.1,
+      "non_registered_limit": 18000,
+      "non_registered_price_return": 0.16,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.07,
+        "XBB": -0.24,
+        "QQQ": 0.32,
+        "VFV": -0.22,
+        "TEC": 0.08,
+        "XEQT": -0.1,
+        "AAPL": 0.29,
+        "MSFT": 0.13,
+        "NVDA": 0.31,
+        "AMZN": -0.17
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_033",
+    "type": "high_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 174000,
+      "interest_income": 2750,
+      "realized_capital_gains": 18500,
+      "rrsp_room": 13500,
+      "fhsa_room": 6500,
+      "prior_loss_balance": 8000,
+      "available_cash": 37000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": 0.06
+    },
+    "investment": {
+      "tfsa_room": 14500,
+      "tfsa_return": -0.04,
+      "non_registered_limit": 28500,
+      "non_registered_price_return": -0.12,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.0,
+        "XBB": 0.09,
+        "QQQ": 0.09,
+        "VFV": -0.07,
+        "TEC": -0.19,
+        "XEQT": 0.16,
+        "AAPL": 0.12,
+        "MSFT": 0.29,
+        "NVDA": 0.16,
+        "AMZN": -0.11
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_034",
+    "type": "no_gains",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 55000,
+      "interest_income": 3250,
+      "realized_capital_gains": 0,
+      "rrsp_room": 21000,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 0,
+      "available_cash": 16500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.14,
+      "fhsa_return": 0.08
+    },
+    "investment": {
+      "tfsa_room": 7000,
+      "tfsa_return": 0.15,
+      "non_registered_limit": 46500,
+      "non_registered_price_return": -0.13,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.18,
+        "XBB": -0.1,
+        "QQQ": 0.16,
+        "VFV": 0.15,
+        "TEC": -0.13,
+        "XEQT": 0.27,
+        "AAPL": 0.09,
+        "MSFT": -0.14,
+        "NVDA": -0.08,
+        "AMZN": 0.13
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_035",
+    "type": "limited_room",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 151000,
+      "interest_income": 750,
+      "realized_capital_gains": 13500,
+      "rrsp_room": 2500,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 5000,
+      "available_cash": 20000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.05,
+      "fhsa_return": 0.1
+    },
+    "investment": {
+      "tfsa_room": 3000,
+      "tfsa_return": 0.0,
+      "non_registered_limit": 1500,
+      "non_registered_price_return": 0.06,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.22,
+        "XBB": 0.03,
+        "QQQ": 0.04,
+        "VFV": 0.32,
+        "TEC": -0.18,
+        "XEQT": 0.27,
+        "AAPL": 0.3,
+        "MSFT": -0.01,
+        "NVDA": -0.12,
+        "AMZN": 0.3
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_036",
+    "type": "ordinary",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 92000,
+      "interest_income": 5000,
+      "realized_capital_gains": 8000,
+      "rrsp_room": 11500,
+      "fhsa_room": 8000,
+      "prior_loss_balance": 1500,
+      "available_cash": 5000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.1,
+      "fhsa_return": -0.04
+    },
+    "investment": {
+      "tfsa_room": 25000,
+      "tfsa_return": -0.09,
+      "non_registered_limit": 2000,
+      "non_registered_price_return": -0.11,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.14,
+        "XBB": 0.17,
+        "QQQ": 0.25,
+        "VFV": 0.0,
+        "TEC": 0.14,
+        "XEQT": 0.12,
+        "AAPL": 0.04,
+        "MSFT": 0.08,
+        "NVDA": -0.1,
+        "AMZN": -0.14
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_037",
+    "type": "low_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 29000,
+      "interest_income": 250,
+      "realized_capital_gains": 4500,
+      "rrsp_room": 15000,
+      "fhsa_room": 2500,
+      "prior_loss_balance": 1500,
+      "available_cash": 0,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.08,
+      "fhsa_return": 0.15
+    },
+    "investment": {
+      "tfsa_room": 21500,
+      "tfsa_return": 0.1,
+      "non_registered_limit": 1500,
+      "non_registered_price_return": -0.07,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.25,
+        "XBB": 0.22,
+        "QQQ": 0.18,
+        "VFV": -0.1,
+        "TEC": -0.09,
+        "XEQT": -0.12,
+        "AAPL": -0.25,
+        "MSFT": 0.34,
+        "NVDA": -0.04,
+        "AMZN": 0.09
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_038",
+    "type": "high_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 214000,
+      "interest_income": 1500,
+      "realized_capital_gains": 16000,
+      "rrsp_room": 12500,
+      "fhsa_room": 5500,
+      "prior_loss_balance": 3500,
+      "available_cash": 10000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": 0.1
+    },
+    "investment": {
+      "tfsa_room": 5500,
+      "tfsa_return": -0.03,
+      "non_registered_limit": 38000,
+      "non_registered_price_return": 0.1,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.0,
+        "XBB": 0.17,
+        "QQQ": -0.12,
+        "VFV": -0.2,
+        "TEC": 0.01,
+        "XEQT": 0.34,
+        "AAPL": 0.22,
+        "MSFT": 0.28,
+        "NVDA": 0.01,
+        "AMZN": 0.07
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_039",
+    "type": "no_gains",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 142000,
+      "interest_income": 3500,
+      "realized_capital_gains": 0,
+      "rrsp_room": 0,
+      "fhsa_room": 0,
+      "prior_loss_balance": 4500,
+      "available_cash": 5000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.08,
+      "fhsa_return": 0.1
+    },
+    "investment": {
+      "tfsa_room": 18500,
+      "tfsa_return": 0.0,
+      "non_registered_limit": 2500,
+      "non_registered_price_return": -0.03,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.09,
+        "XBB": -0.14,
+        "QQQ": 0.34,
+        "VFV": 0.15,
+        "TEC": 0.31,
+        "XEQT": 0.32,
+        "AAPL": 0.14,
+        "MSFT": -0.03,
+        "NVDA": 0.13,
+        "AMZN": 0.16
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_040",
+    "type": "limited_room",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 64000,
+      "interest_income": 4000,
+      "realized_capital_gains": 13500,
+      "rrsp_room": 2000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 500,
+      "available_cash": 5000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.09,
+      "fhsa_return": 0.06
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": 0.03,
+      "non_registered_limit": 6000,
+      "non_registered_price_return": -0.15,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.09,
+        "XBB": 0.27,
+        "QQQ": 0.26,
+        "VFV": -0.19,
+        "TEC": -0.22,
+        "XEQT": 0.29,
+        "AAPL": -0.09,
+        "MSFT": -0.19,
+        "NVDA": -0.18,
+        "AMZN": 0.25
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_041",
+    "type": "ordinary",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 62000,
+      "interest_income": 4000,
+      "realized_capital_gains": 3500,
+      "rrsp_room": 4500,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 6000,
+      "available_cash": 26500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.01,
+      "fhsa_return": 0.04
+    },
+    "investment": {
+      "tfsa_room": 16500,
+      "tfsa_return": 0.03,
+      "non_registered_limit": 44000,
+      "non_registered_price_return": -0.09,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.1,
+        "XBB": -0.25,
+        "QQQ": -0.04,
+        "VFV": -0.03,
+        "TEC": -0.15,
+        "XEQT": -0.15,
+        "AAPL": 0.02,
+        "MSFT": 0.12,
+        "NVDA": 0.2,
+        "AMZN": -0.13
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_042",
+    "type": "low_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 26000,
+      "interest_income": 4250,
+      "realized_capital_gains": 1500,
+      "rrsp_room": 19000,
+      "fhsa_room": 5500,
+      "prior_loss_balance": 4500,
+      "available_cash": 15000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.05,
+      "fhsa_return": 0.14
+    },
+    "investment": {
+      "tfsa_room": 30000,
+      "tfsa_return": 0.0,
+      "non_registered_limit": 31500,
+      "non_registered_price_return": 0.19,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.06,
+        "XBB": -0.08,
+        "QQQ": -0.01,
+        "VFV": -0.01,
+        "TEC": 0.23,
+        "XEQT": 0.11,
+        "AAPL": 0.07,
+        "MSFT": 0.12,
+        "NVDA": 0.12,
+        "AMZN": 0.06
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_043",
+    "type": "high_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 277000,
+      "interest_income": 4250,
+      "realized_capital_gains": 5500,
+      "rrsp_room": 500,
+      "fhsa_room": 0,
+      "prior_loss_balance": 2500,
+      "available_cash": 29500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.04,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 8000,
+      "tfsa_return": -0.09,
+      "non_registered_limit": 49000,
+      "non_registered_price_return": 0.2,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.02,
+        "XBB": 0.07,
+        "QQQ": 0.3,
+        "VFV": 0.18,
+        "TEC": -0.02,
+        "XEQT": 0.15,
+        "AAPL": 0.29,
+        "MSFT": 0.2,
+        "NVDA": -0.23,
+        "AMZN": -0.06
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_044",
+    "type": "no_gains",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 50000,
+      "interest_income": 0,
+      "realized_capital_gains": 0,
+      "rrsp_room": 20500,
+      "fhsa_room": 8000,
+      "prior_loss_balance": 4500,
+      "available_cash": 18500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.08,
+      "fhsa_return": 0.0
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": 0.12,
+      "non_registered_limit": 30500,
+      "non_registered_price_return": -0.09,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.0,
+        "XBB": -0.08,
+        "QQQ": 0.07,
+        "VFV": 0.05,
+        "TEC": -0.04,
+        "XEQT": -0.24,
+        "AAPL": -0.02,
+        "MSFT": 0.27,
+        "NVDA": 0.03,
+        "AMZN": -0.12
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_045",
+    "type": "limited_room",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 44000,
+      "interest_income": 4250,
+      "realized_capital_gains": 19500,
+      "rrsp_room": 1000,
+      "fhsa_room": 1500,
+      "prior_loss_balance": 7000,
+      "available_cash": 18500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.01,
+      "fhsa_return": 0.02
+    },
+    "investment": {
+      "tfsa_room": 2000,
+      "tfsa_return": 0.13,
+      "non_registered_limit": 7500,
+      "non_registered_price_return": 0.1,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.17,
+        "XBB": 0.25,
+        "QQQ": 0.11,
+        "VFV": -0.01,
+        "TEC": 0.12,
+        "XEQT": 0.29,
+        "AAPL": -0.23,
+        "MSFT": 0.14,
+        "NVDA": 0.28,
+        "AMZN": 0.0
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_046",
+    "type": "ordinary",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 147000,
+      "interest_income": 750,
+      "realized_capital_gains": 4500,
+      "rrsp_room": 2500,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 2500,
+      "available_cash": 9500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.08,
+      "fhsa_return": 0.12
+    },
+    "investment": {
+      "tfsa_room": 23500,
+      "tfsa_return": -0.1,
+      "non_registered_limit": 10000,
+      "non_registered_price_return": -0.06,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.17,
+        "XBB": -0.2,
+        "QQQ": -0.01,
+        "VFV": 0.32,
+        "TEC": 0.16,
+        "XEQT": 0.27,
+        "AAPL": -0.08,
+        "MSFT": 0.34,
+        "NVDA": -0.19,
+        "AMZN": -0.05
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_047",
+    "type": "low_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 11000,
+      "interest_income": 1500,
+      "realized_capital_gains": 2000,
+      "rrsp_room": 20500,
+      "fhsa_room": 5000,
+      "prior_loss_balance": 5000,
+      "available_cash": 5500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.0,
+      "fhsa_return": -0.04
+    },
+    "investment": {
+      "tfsa_room": 27500,
+      "tfsa_return": 0.04,
+      "non_registered_limit": 24500,
+      "non_registered_price_return": -0.04,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.28,
+        "XBB": 0.27,
+        "QQQ": -0.19,
+        "VFV": 0.11,
+        "TEC": 0.2,
+        "XEQT": 0.24,
+        "AAPL": -0.16,
+        "MSFT": -0.15,
+        "NVDA": 0.05,
+        "AMZN": 0.32
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_048",
+    "type": "high_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 235000,
+      "interest_income": 4750,
+      "realized_capital_gains": 34500,
+      "rrsp_room": 24000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 6500,
+      "available_cash": 23000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.1,
+      "fhsa_return": -0.05
+    },
+    "investment": {
+      "tfsa_room": 2500,
+      "tfsa_return": 0.01,
+      "non_registered_limit": 46500,
+      "non_registered_price_return": 0.18,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.15,
+        "XBB": -0.08,
+        "QQQ": 0.26,
+        "VFV": 0.35,
+        "TEC": 0.3,
+        "XEQT": 0.23,
+        "AAPL": 0.11,
+        "MSFT": 0.22,
+        "NVDA": 0.29,
+        "AMZN": 0.05
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_049",
+    "type": "no_gains",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 76000,
+      "interest_income": 3000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 7500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 1500,
+      "available_cash": 17500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.1,
+      "fhsa_return": -0.06
+    },
+    "investment": {
+      "tfsa_room": 6500,
+      "tfsa_return": -0.08,
+      "non_registered_limit": 40500,
+      "non_registered_price_return": -0.12,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.1,
+        "XBB": 0.02,
+        "QQQ": -0.15,
+        "VFV": 0.14,
+        "TEC": 0.33,
+        "XEQT": -0.25,
+        "AAPL": 0.33,
+        "MSFT": 0.22,
+        "NVDA": 0.02,
+        "AMZN": -0.25
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_050",
+    "type": "limited_room",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 125000,
+      "interest_income": 3750,
+      "realized_capital_gains": 10500,
+      "rrsp_room": 3000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 8000,
+      "available_cash": 16500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.06,
+      "fhsa_return": 0.01
+    },
+    "investment": {
+      "tfsa_room": 2500,
+      "tfsa_return": -0.05,
+      "non_registered_limit": 8000,
+      "non_registered_price_return": -0.14,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.12,
+        "XBB": 0.26,
+        "QQQ": -0.13,
+        "VFV": 0.13,
+        "TEC": 0.04,
+        "XEQT": 0.01,
+        "AAPL": -0.17,
+        "MSFT": 0.16,
+        "NVDA": 0.23,
+        "AMZN": 0.18
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_051",
+    "type": "ordinary",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 64000,
+      "interest_income": 2750,
+      "realized_capital_gains": 16000,
+      "rrsp_room": 8500,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 3500,
+      "available_cash": 11000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": 0.1
+    },
+    "investment": {
+      "tfsa_room": 24000,
+      "tfsa_return": 0.15,
+      "non_registered_limit": 0,
+      "non_registered_price_return": 0.15,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.11,
+        "XBB": -0.02,
+        "QQQ": 0.27,
+        "VFV": -0.23,
+        "TEC": 0.09,
+        "XEQT": -0.02,
+        "AAPL": -0.16,
+        "MSFT": -0.18,
+        "NVDA": 0.15,
+        "AMZN": -0.12
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_052",
+    "type": "low_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 21000,
+      "interest_income": 2000,
+      "realized_capital_gains": 5000,
+      "rrsp_room": 17500,
+      "fhsa_room": 1500,
+      "prior_loss_balance": 3500,
+      "available_cash": 7500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.03,
+      "fhsa_return": -0.01
+    },
+    "investment": {
+      "tfsa_room": 4500,
+      "tfsa_return": 0.11,
+      "non_registered_limit": 31000,
+      "non_registered_price_return": -0.02,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.19,
+        "XBB": 0.13,
+        "QQQ": -0.23,
+        "VFV": 0.07,
+        "TEC": 0.05,
+        "XEQT": 0.3,
+        "AAPL": -0.2,
+        "MSFT": -0.23,
+        "NVDA": 0.24,
+        "AMZN": -0.2
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_053",
+    "type": "high_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 238000,
+      "interest_income": 3250,
+      "realized_capital_gains": 2000,
+      "rrsp_room": 19000,
+      "fhsa_room": 8000,
+      "prior_loss_balance": 3000,
+      "available_cash": 48500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.03,
+      "fhsa_return": 0.12
+    },
+    "investment": {
+      "tfsa_room": 18500,
+      "tfsa_return": 0.02,
+      "non_registered_limit": 46000,
+      "non_registered_price_return": -0.14,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.33,
+        "XBB": -0.1,
+        "QQQ": 0.13,
+        "VFV": 0.27,
+        "TEC": -0.13,
+        "XEQT": -0.15,
+        "AAPL": 0.28,
+        "MSFT": 0.28,
+        "NVDA": 0.24,
+        "AMZN": 0.1
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_054",
+    "type": "no_gains",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 161000,
+      "interest_income": 3250,
+      "realized_capital_gains": 0,
+      "rrsp_room": 10000,
+      "fhsa_room": 0,
+      "prior_loss_balance": 6000,
+      "available_cash": 19000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.06,
+      "fhsa_return": 0.14
+    },
+    "investment": {
+      "tfsa_room": 20500,
+      "tfsa_return": 0.13,
+      "non_registered_limit": 6500,
+      "non_registered_price_return": 0.07,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.27,
+        "XBB": 0.02,
+        "QQQ": 0.19,
+        "VFV": 0.05,
+        "TEC": 0.03,
+        "XEQT": -0.1,
+        "AAPL": -0.16,
+        "MSFT": 0.14,
+        "NVDA": -0.1,
+        "AMZN": -0.03
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_055",
+    "type": "limited_room",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 101000,
+      "interest_income": 5000,
+      "realized_capital_gains": 10000,
+      "rrsp_room": 0,
+      "fhsa_room": 0,
+      "prior_loss_balance": 2500,
+      "available_cash": 11000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.1,
+      "fhsa_return": -0.08
+    },
+    "investment": {
+      "tfsa_room": 1500,
+      "tfsa_return": -0.05,
+      "non_registered_limit": 9500,
+      "non_registered_price_return": -0.08,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.29,
+        "XBB": 0.04,
+        "QQQ": 0.13,
+        "VFV": -0.18,
+        "TEC": -0.15,
+        "XEQT": 0.34,
+        "AAPL": 0.04,
+        "MSFT": 0.03,
+        "NVDA": 0.05,
+        "AMZN": 0.05
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_056",
+    "type": "ordinary",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 103000,
+      "interest_income": 250,
+      "realized_capital_gains": 15500,
+      "rrsp_room": 16500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 2000,
+      "available_cash": 14500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.12,
+      "fhsa_return": -0.01
+    },
+    "investment": {
+      "tfsa_room": 27000,
+      "tfsa_return": -0.02,
+      "non_registered_limit": 38000,
+      "non_registered_price_return": 0.07,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.11,
+        "XBB": -0.19,
+        "QQQ": -0.13,
+        "VFV": 0.32,
+        "TEC": 0.03,
+        "XEQT": -0.09,
+        "AAPL": 0.21,
+        "MSFT": 0.25,
+        "NVDA": 0.13,
+        "AMZN": -0.15
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_057",
+    "type": "low_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 24000,
+      "interest_income": 4750,
+      "realized_capital_gains": 4500,
+      "rrsp_room": 0,
+      "fhsa_room": 2500,
+      "prior_loss_balance": 6500,
+      "available_cash": 5500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.04,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 29500,
+      "tfsa_return": 0.11,
+      "non_registered_limit": 24000,
+      "non_registered_price_return": -0.01,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.03,
+        "XBB": -0.1,
+        "QQQ": 0.21,
+        "VFV": -0.08,
+        "TEC": 0.31,
+        "XEQT": -0.22,
+        "AAPL": 0.31,
+        "MSFT": -0.16,
+        "NVDA": 0.33,
+        "AMZN": 0.24
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_058",
+    "type": "high_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 163000,
+      "interest_income": 5000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 9500,
+      "fhsa_room": 7000,
+      "prior_loss_balance": 8000,
+      "available_cash": 36000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.08,
+      "fhsa_return": 0.03
+    },
+    "investment": {
+      "tfsa_room": 21500,
+      "tfsa_return": 0.11,
+      "non_registered_limit": 17000,
+      "non_registered_price_return": 0.16,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.02,
+        "XBB": -0.19,
+        "QQQ": -0.21,
+        "VFV": 0.35,
+        "TEC": 0.12,
+        "XEQT": 0.13,
+        "AAPL": 0.33,
+        "MSFT": -0.22,
+        "NVDA": 0.19,
+        "AMZN": 0.08
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_059",
+    "type": "no_gains",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 43000,
+      "interest_income": 2000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 26000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 5000,
+      "available_cash": 34500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.07,
+      "fhsa_return": 0.08
+    },
+    "investment": {
+      "tfsa_room": 9500,
+      "tfsa_return": -0.07,
+      "non_registered_limit": 46500,
+      "non_registered_price_return": -0.13,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.3,
+        "XBB": 0.26,
+        "QQQ": -0.17,
+        "VFV": -0.19,
+        "TEC": 0.21,
+        "XEQT": 0.22,
+        "AAPL": -0.25,
+        "MSFT": -0.05,
+        "NVDA": 0.24,
+        "AMZN": -0.14
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_060",
+    "type": "limited_room",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 143000,
+      "interest_income": 3250,
+      "realized_capital_gains": 14000,
+      "rrsp_room": 0,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 1000,
+      "available_cash": 5000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.04,
+      "fhsa_return": 0.05
+    },
+    "investment": {
+      "tfsa_room": 2000,
+      "tfsa_return": 0.04,
+      "non_registered_limit": 6000,
+      "non_registered_price_return": -0.03,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.27,
+        "XBB": -0.1,
+        "QQQ": 0.28,
+        "VFV": 0.12,
+        "TEC": -0.08,
+        "XEQT": -0.13,
+        "AAPL": -0.03,
+        "MSFT": 0.11,
+        "NVDA": 0.17,
+        "AMZN": -0.09
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_061",
+    "type": "ordinary",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 112000,
+      "interest_income": 1250,
+      "realized_capital_gains": 3000,
+      "rrsp_room": 10000,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 4500,
+      "available_cash": 18500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.0,
+      "fhsa_return": 0.03
+    },
+    "investment": {
+      "tfsa_room": 4000,
+      "tfsa_return": -0.04,
+      "non_registered_limit": 46500,
+      "non_registered_price_return": 0.09,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.17,
+        "XBB": 0.33,
+        "QQQ": -0.14,
+        "VFV": 0.2,
+        "TEC": 0.05,
+        "XEQT": -0.08,
+        "AAPL": 0.0,
+        "MSFT": -0.02,
+        "NVDA": -0.22,
+        "AMZN": 0.15
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_062",
+    "type": "low_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 40000,
+      "interest_income": 4250,
+      "realized_capital_gains": 1000,
+      "rrsp_room": 4500,
+      "fhsa_room": 5000,
+      "prior_loss_balance": 3000,
+      "available_cash": 4500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.14,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 21500,
+      "tfsa_return": 0.1,
+      "non_registered_limit": 43000,
+      "non_registered_price_return": 0.2,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.35,
+        "XBB": 0.29,
+        "QQQ": 0.34,
+        "VFV": 0.27,
+        "TEC": 0.2,
+        "XEQT": -0.01,
+        "AAPL": 0.12,
+        "MSFT": -0.25,
+        "NVDA": -0.18,
+        "AMZN": 0.12
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_063",
+    "type": "high_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 230000,
+      "interest_income": 4250,
+      "realized_capital_gains": 12500,
+      "rrsp_room": 3000,
+      "fhsa_room": 0,
+      "prior_loss_balance": 7000,
+      "available_cash": 39000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.15,
+      "fhsa_return": 0.11
+    },
+    "investment": {
+      "tfsa_room": 20500,
+      "tfsa_return": 0.03,
+      "non_registered_limit": 48500,
+      "non_registered_price_return": 0.14,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.01,
+        "XBB": -0.04,
+        "QQQ": -0.1,
+        "VFV": -0.16,
+        "TEC": 0.09,
+        "XEQT": 0.05,
+        "AAPL": -0.23,
+        "MSFT": 0.02,
+        "NVDA": -0.05,
+        "AMZN": -0.01
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_064",
+    "type": "no_gains",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 152000,
+      "interest_income": 0,
+      "realized_capital_gains": 0,
+      "rrsp_room": 15500,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 500,
+      "available_cash": 10000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.14,
+      "fhsa_return": 0.14
+    },
+    "investment": {
+      "tfsa_room": 8000,
+      "tfsa_return": -0.1,
+      "non_registered_limit": 16500,
+      "non_registered_price_return": -0.01,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.11,
+        "XBB": 0.16,
+        "QQQ": 0.27,
+        "VFV": -0.16,
+        "TEC": 0.18,
+        "XEQT": 0.0,
+        "AAPL": 0.09,
+        "MSFT": 0.06,
+        "NVDA": -0.08,
+        "AMZN": -0.17
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_065",
+    "type": "limited_room",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 114000,
+      "interest_income": 500,
+      "realized_capital_gains": 15000,
+      "rrsp_room": 1500,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 0,
+      "available_cash": 27500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.07,
+      "fhsa_return": -0.03
+    },
+    "investment": {
+      "tfsa_room": 2000,
+      "tfsa_return": 0.12,
+      "non_registered_limit": 1500,
+      "non_registered_price_return": -0.11,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.11,
+        "XBB": 0.14,
+        "QQQ": 0.0,
+        "VFV": 0.02,
+        "TEC": -0.08,
+        "XEQT": -0.22,
+        "AAPL": 0.18,
+        "MSFT": 0.16,
+        "NVDA": -0.03,
+        "AMZN": -0.07
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_066",
+    "type": "ordinary",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 86000,
+      "interest_income": 5000,
+      "realized_capital_gains": 1000,
+      "rrsp_room": 12500,
+      "fhsa_room": 1500,
+      "prior_loss_balance": 500,
+      "available_cash": 33000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": 0.07
+    },
+    "investment": {
+      "tfsa_room": 8000,
+      "tfsa_return": 0.12,
+      "non_registered_limit": 30000,
+      "non_registered_price_return": -0.04,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.02,
+        "XBB": 0.2,
+        "QQQ": 0.29,
+        "VFV": 0.13,
+        "TEC": -0.11,
+        "XEQT": 0.31,
+        "AAPL": 0.26,
+        "MSFT": 0.08,
+        "NVDA": 0.17,
+        "AMZN": 0.14
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_067",
+    "type": "low_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 4000,
+      "interest_income": 4750,
+      "realized_capital_gains": 4000,
+      "rrsp_room": 7000,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 3000,
+      "available_cash": 12000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.01,
+      "fhsa_return": 0.13
+    },
+    "investment": {
+      "tfsa_room": 5500,
+      "tfsa_return": 0.08,
+      "non_registered_limit": 11500,
+      "non_registered_price_return": -0.15,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.03,
+        "XBB": -0.25,
+        "QQQ": -0.13,
+        "VFV": 0.22,
+        "TEC": 0.14,
+        "XEQT": 0.13,
+        "AAPL": 0.33,
+        "MSFT": 0.0,
+        "NVDA": -0.1,
+        "AMZN": -0.13
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_068",
+    "type": "high_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 261000,
+      "interest_income": 250,
+      "realized_capital_gains": 30000,
+      "rrsp_room": 27500,
+      "fhsa_room": 7500,
+      "prior_loss_balance": 4000,
+      "available_cash": 48000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.03,
+      "fhsa_return": 0.03
+    },
+    "investment": {
+      "tfsa_room": 4000,
+      "tfsa_return": -0.03,
+      "non_registered_limit": 20500,
+      "non_registered_price_return": 0.1,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.12,
+        "XBB": -0.05,
+        "QQQ": -0.14,
+        "VFV": 0.01,
+        "TEC": -0.16,
+        "XEQT": -0.14,
+        "AAPL": -0.21,
+        "MSFT": 0.03,
+        "NVDA": 0.22,
+        "AMZN": -0.18
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_069",
+    "type": "no_gains",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 134000,
+      "interest_income": 2500,
+      "realized_capital_gains": 0,
+      "rrsp_room": 4000,
+      "fhsa_room": 6500,
+      "prior_loss_balance": 6500,
+      "available_cash": 31500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.02,
+      "fhsa_return": 0.14
+    },
+    "investment": {
+      "tfsa_room": 8000,
+      "tfsa_return": 0.15,
+      "non_registered_limit": 6500,
+      "non_registered_price_return": 0.07,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.21,
+        "XBB": 0.24,
+        "QQQ": -0.05,
+        "VFV": 0.1,
+        "TEC": 0.19,
+        "XEQT": 0.23,
+        "AAPL": -0.21,
+        "MSFT": -0.06,
+        "NVDA": 0.31,
+        "AMZN": 0.05
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_070",
+    "type": "limited_room",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 64000,
+      "interest_income": 0,
+      "realized_capital_gains": 14500,
+      "rrsp_room": 2000,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 4500,
+      "available_cash": 32000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.08,
+      "fhsa_return": 0.11
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": 0.14,
+      "non_registered_limit": 8500,
+      "non_registered_price_return": -0.1,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.12,
+        "XBB": 0.03,
+        "QQQ": 0.17,
+        "VFV": 0.03,
+        "TEC": 0.3,
+        "XEQT": -0.17,
+        "AAPL": 0.21,
+        "MSFT": 0.02,
+        "NVDA": 0.31,
+        "AMZN": 0.03
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_071",
+    "type": "ordinary",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 90000,
+      "interest_income": 4500,
+      "realized_capital_gains": 13500,
+      "rrsp_room": 13000,
+      "fhsa_room": 5500,
+      "prior_loss_balance": 8000,
+      "available_cash": 25500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.02,
+      "fhsa_return": 0.07
+    },
+    "investment": {
+      "tfsa_room": 22000,
+      "tfsa_return": 0.15,
+      "non_registered_limit": 39000,
+      "non_registered_price_return": -0.01,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.02,
+        "XBB": 0.05,
+        "QQQ": 0.0,
+        "VFV": 0.14,
+        "TEC": -0.04,
+        "XEQT": 0.2,
+        "AAPL": -0.02,
+        "MSFT": -0.21,
+        "NVDA": 0.12,
+        "AMZN": 0.17
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_072",
+    "type": "low_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 6000,
+      "interest_income": 4500,
+      "realized_capital_gains": 0,
+      "rrsp_room": 25500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 2500,
+      "available_cash": 13500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.05,
+      "fhsa_return": -0.04
+    },
+    "investment": {
+      "tfsa_room": 13000,
+      "tfsa_return": -0.01,
+      "non_registered_limit": 45500,
+      "non_registered_price_return": -0.14,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.32,
+        "XBB": 0.08,
+        "QQQ": 0.21,
+        "VFV": -0.18,
+        "TEC": -0.04,
+        "XEQT": -0.08,
+        "AAPL": 0.04,
+        "MSFT": -0.01,
+        "NVDA": 0.01,
+        "AMZN": -0.15
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_073",
+    "type": "high_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 185000,
+      "interest_income": 250,
+      "realized_capital_gains": 33000,
+      "rrsp_room": 20000,
+      "fhsa_room": 3000,
+      "prior_loss_balance": 500,
+      "available_cash": 21000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.1,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": 0.03,
+      "non_registered_limit": 11000,
+      "non_registered_price_return": -0.15,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.08,
+        "XBB": 0.05,
+        "QQQ": -0.23,
+        "VFV": -0.11,
+        "TEC": 0.35,
+        "XEQT": 0.03,
+        "AAPL": -0.17,
+        "MSFT": 0.35,
+        "NVDA": -0.23,
+        "AMZN": 0.0
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_074",
+    "type": "no_gains",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 159000,
+      "interest_income": 2500,
+      "realized_capital_gains": 0,
+      "rrsp_room": 2500,
+      "fhsa_room": 6000,
+      "prior_loss_balance": 7000,
+      "available_cash": 26500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.08,
+      "fhsa_return": 0.04
+    },
+    "investment": {
+      "tfsa_room": 21000,
+      "tfsa_return": -0.01,
+      "non_registered_limit": 12500,
+      "non_registered_price_return": -0.06,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.09,
+        "XBB": 0.0,
+        "QQQ": 0.31,
+        "VFV": -0.21,
+        "TEC": -0.21,
+        "XEQT": -0.25,
+        "AAPL": -0.06,
+        "MSFT": 0.14,
+        "NVDA": -0.19,
+        "AMZN": 0.29
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_075",
+    "type": "limited_room",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 120000,
+      "interest_income": 1000,
+      "realized_capital_gains": 3000,
+      "rrsp_room": 500,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 5000,
+      "available_cash": 8000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": 0.12
+    },
+    "investment": {
+      "tfsa_room": 2500,
+      "tfsa_return": -0.1,
+      "non_registered_limit": 10000,
+      "non_registered_price_return": 0.0,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.18,
+        "XBB": 0.04,
+        "QQQ": -0.19,
+        "VFV": 0.28,
+        "TEC": -0.15,
+        "XEQT": -0.12,
+        "AAPL": 0.2,
+        "MSFT": 0.1,
+        "NVDA": -0.09,
+        "AMZN": 0.16
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_076",
+    "type": "ordinary",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 87000,
+      "interest_income": 1250,
+      "realized_capital_gains": 10500,
+      "rrsp_room": 14000,
+      "fhsa_room": 0,
+      "prior_loss_balance": 1500,
+      "available_cash": 35000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.05,
+      "fhsa_return": 0.14
+    },
+    "investment": {
+      "tfsa_room": 500,
+      "tfsa_return": 0.13,
+      "non_registered_limit": 37000,
+      "non_registered_price_return": -0.12,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.07,
+        "XBB": -0.05,
+        "QQQ": 0.2,
+        "VFV": 0.08,
+        "TEC": -0.22,
+        "XEQT": 0.21,
+        "AAPL": -0.08,
+        "MSFT": -0.16,
+        "NVDA": 0.02,
+        "AMZN": -0.07
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_077",
+    "type": "low_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 15000,
+      "interest_income": 1250,
+      "realized_capital_gains": 3000,
+      "rrsp_room": 29500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 3500,
+      "available_cash": 0,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.04,
+      "fhsa_return": 0.15
+    },
+    "investment": {
+      "tfsa_room": 25500,
+      "tfsa_return": -0.08,
+      "non_registered_limit": 16000,
+      "non_registered_price_return": 0.01,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.19,
+        "XBB": 0.34,
+        "QQQ": -0.06,
+        "VFV": 0.35,
+        "TEC": 0.01,
+        "XEQT": -0.16,
+        "AAPL": 0.02,
+        "MSFT": -0.03,
+        "NVDA": 0.08,
+        "AMZN": 0.17
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_078",
+    "type": "high_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 175000,
+      "interest_income": 2250,
+      "realized_capital_gains": 11000,
+      "rrsp_room": 11500,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 1000,
+      "available_cash": 20500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.1,
+      "fhsa_return": 0.08
+    },
+    "investment": {
+      "tfsa_room": 16000,
+      "tfsa_return": -0.05,
+      "non_registered_limit": 26000,
+      "non_registered_price_return": -0.15,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.22,
+        "XBB": 0.21,
+        "QQQ": 0.29,
+        "VFV": 0.2,
+        "TEC": 0.09,
+        "XEQT": 0.19,
+        "AAPL": 0.23,
+        "MSFT": 0.07,
+        "NVDA": 0.16,
+        "AMZN": -0.25
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_079",
+    "type": "no_gains",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 173000,
+      "interest_income": 500,
+      "realized_capital_gains": 0,
+      "rrsp_room": 12500,
+      "fhsa_room": 7500,
+      "prior_loss_balance": 4000,
+      "available_cash": 18000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.04,
+      "fhsa_return": 0.12
+    },
+    "investment": {
+      "tfsa_room": 4000,
+      "tfsa_return": -0.08,
+      "non_registered_limit": 35500,
+      "non_registered_price_return": 0.18,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.16,
+        "XBB": -0.13,
+        "QQQ": -0.03,
+        "VFV": 0.33,
+        "TEC": -0.09,
+        "XEQT": -0.15,
+        "AAPL": -0.21,
+        "MSFT": -0.12,
+        "NVDA": 0.19,
+        "AMZN": -0.04
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_080",
+    "type": "limited_room",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 81000,
+      "interest_income": 3000,
+      "realized_capital_gains": 3500,
+      "rrsp_room": 3000,
+      "fhsa_room": 1500,
+      "prior_loss_balance": 5000,
+      "available_cash": 14000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.07,
+      "fhsa_return": 0.12
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": -0.07,
+      "non_registered_limit": 500,
+      "non_registered_price_return": 0.11,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.04,
+        "XBB": -0.07,
+        "QQQ": -0.06,
+        "VFV": 0.08,
+        "TEC": -0.21,
+        "XEQT": 0.33,
+        "AAPL": 0.24,
+        "MSFT": -0.15,
+        "NVDA": -0.23,
+        "AMZN": -0.25
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_081",
+    "type": "ordinary",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 51000,
+      "interest_income": 0,
+      "realized_capital_gains": 16500,
+      "rrsp_room": 27000,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 3000,
+      "available_cash": 40000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.04,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 8000,
+      "tfsa_return": 0.14,
+      "non_registered_limit": 38500,
+      "non_registered_price_return": 0.08,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.21,
+        "XBB": 0.16,
+        "QQQ": 0.07,
+        "VFV": 0.06,
+        "TEC": 0.28,
+        "XEQT": 0.21,
+        "AAPL": -0.19,
+        "MSFT": -0.23,
+        "NVDA": 0.03,
+        "AMZN": -0.1
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_082",
+    "type": "low_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 32000,
+      "interest_income": 250,
+      "realized_capital_gains": 3500,
+      "rrsp_room": 8500,
+      "fhsa_room": 2500,
+      "prior_loss_balance": 8000,
+      "available_cash": 10500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.04,
+      "fhsa_return": 0.01
+    },
+    "investment": {
+      "tfsa_room": 8000,
+      "tfsa_return": 0.02,
+      "non_registered_limit": 34000,
+      "non_registered_price_return": 0.14,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.12,
+        "XBB": -0.25,
+        "QQQ": 0.11,
+        "VFV": 0.34,
+        "TEC": -0.07,
+        "XEQT": -0.02,
+        "AAPL": 0.26,
+        "MSFT": 0.28,
+        "NVDA": 0.1,
+        "AMZN": -0.05
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_083",
+    "type": "high_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 300000,
+      "interest_income": 1000,
+      "realized_capital_gains": 16000,
+      "rrsp_room": 23000,
+      "fhsa_room": 3500,
+      "prior_loss_balance": 7500,
+      "available_cash": 19500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.03,
+      "fhsa_return": 0.04
+    },
+    "investment": {
+      "tfsa_room": 12000,
+      "tfsa_return": -0.01,
+      "non_registered_limit": 15000,
+      "non_registered_price_return": 0.04,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.19,
+        "XBB": -0.14,
+        "QQQ": 0.29,
+        "VFV": -0.21,
+        "TEC": -0.19,
+        "XEQT": 0.12,
+        "AAPL": 0.05,
+        "MSFT": -0.2,
+        "NVDA": 0.27,
+        "AMZN": 0.02
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_084",
+    "type": "no_gains",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 53000,
+      "interest_income": 3500,
+      "realized_capital_gains": 0,
+      "rrsp_room": 0,
+      "fhsa_room": 7000,
+      "prior_loss_balance": 500,
+      "available_cash": 39000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.1,
+      "fhsa_return": 0.11
+    },
+    "investment": {
+      "tfsa_room": 21000,
+      "tfsa_return": -0.03,
+      "non_registered_limit": 31500,
+      "non_registered_price_return": 0.18,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 0
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.03,
+        "XBB": -0.12,
+        "QQQ": -0.1,
+        "VFV": -0.02,
+        "TEC": 0.34,
+        "XEQT": 0.21,
+        "AAPL": -0.13,
+        "MSFT": -0.02,
+        "NVDA": -0.22,
+        "AMZN": 0.3
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_085",
+    "type": "limited_room",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 162000,
+      "interest_income": 3000,
+      "realized_capital_gains": 14500,
+      "rrsp_room": 0,
+      "fhsa_room": 1000,
+      "prior_loss_balance": 2000,
+      "available_cash": 13500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.09,
+      "fhsa_return": 0.09
+    },
+    "investment": {
+      "tfsa_room": 0,
+      "tfsa_return": 0.02,
+      "non_registered_limit": 8500,
+      "non_registered_price_return": -0.14,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.03,
+        "XBB": 0.16,
+        "QQQ": -0.04,
+        "VFV": -0.21,
+        "TEC": 0.28,
+        "XEQT": 0.22,
+        "AAPL": 0.09,
+        "MSFT": -0.06,
+        "NVDA": 0.23,
+        "AMZN": 0.21
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_086",
+    "type": "ordinary",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 154000,
+      "interest_income": 4000,
+      "realized_capital_gains": 13500,
+      "rrsp_room": 2000,
+      "fhsa_room": 2500,
+      "prior_loss_balance": 6000,
+      "available_cash": 5500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.12,
+      "fhsa_return": 0.14
+    },
+    "investment": {
+      "tfsa_room": 22000,
+      "tfsa_return": 0.02,
+      "non_registered_limit": 12000,
+      "non_registered_price_return": -0.11,
+      "non_registered_interest_rate": 0.01,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.08,
+        "XBB": 0.23,
+        "QQQ": 0.26,
+        "VFV": 0.3,
+        "TEC": -0.23,
+        "XEQT": 0.12,
+        "AAPL": 0.22,
+        "MSFT": -0.11,
+        "NVDA": 0.15,
+        "AMZN": 0.16
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_087",
+    "type": "low_income",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 38000,
+      "interest_income": 1500,
+      "realized_capital_gains": 2000,
+      "rrsp_room": 29000,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 1000,
+      "available_cash": 10500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.08,
+      "fhsa_return": 0.04
+    },
+    "investment": {
+      "tfsa_room": 16000,
+      "tfsa_return": 0.07,
+      "non_registered_limit": 24000,
+      "non_registered_price_return": -0.03,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.2,
+        "XBB": -0.1,
+        "QQQ": 0.17,
+        "VFV": -0.21,
+        "TEC": 0.12,
+        "XEQT": -0.1,
+        "AAPL": -0.04,
+        "MSFT": -0.07,
+        "NVDA": 0.05,
+        "AMZN": -0.24
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_088",
+    "type": "high_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 241000,
+      "interest_income": 3250,
+      "realized_capital_gains": 2500,
+      "rrsp_room": 18500,
+      "fhsa_room": 4000,
+      "prior_loss_balance": 8000,
+      "available_cash": 23000,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.06,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 7500,
+      "tfsa_return": 0.14,
+      "non_registered_limit": 17500,
+      "non_registered_price_return": 0.16,
+      "non_registered_interest_rate": 0.04,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.14,
+        "XBB": 0.35,
+        "QQQ": 0.25,
+        "VFV": 0.25,
+        "TEC": 0.32,
+        "XEQT": -0.06,
+        "AAPL": 0.13,
+        "MSFT": -0.13,
+        "NVDA": 0.02,
+        "AMZN": -0.2
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_089",
+    "type": "no_gains",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 58000,
+      "interest_income": 5000,
+      "realized_capital_gains": 0,
+      "rrsp_room": 18000,
+      "fhsa_room": 6500,
+      "prior_loss_balance": 6500,
+      "available_cash": 39500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.07,
+      "fhsa_return": -0.1
+    },
+    "investment": {
+      "tfsa_room": 18500,
+      "tfsa_return": 0.09,
+      "non_registered_limit": 48500,
+      "non_registered_price_return": 0.03,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.02,
+        "XBB": 0.29,
+        "QQQ": -0.18,
+        "VFV": -0.03,
+        "TEC": 0.3,
+        "XEQT": -0.22,
+        "AAPL": -0.25,
+        "MSFT": 0.23,
+        "NVDA": -0.08,
+        "AMZN": 0.19
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_090",
+    "type": "limited_room",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 138000,
+      "interest_income": 4000,
+      "realized_capital_gains": 7000,
+      "rrsp_room": 1500,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 5500,
+      "available_cash": 12500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.1,
+      "fhsa_return": 0.02
+    },
+    "investment": {
+      "tfsa_room": 1000,
+      "tfsa_return": 0.1,
+      "non_registered_limit": 2000,
+      "non_registered_price_return": -0.09,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.01,
+        "XBB": -0.25,
+        "QQQ": 0.33,
+        "VFV": -0.12,
+        "TEC": -0.01,
+        "XEQT": -0.15,
+        "AAPL": 0.01,
+        "MSFT": 0.27,
+        "NVDA": -0.17,
+        "AMZN": 0.33
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_091",
+    "type": "ordinary",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 97000,
+      "interest_income": 2000,
+      "realized_capital_gains": 17000,
+      "rrsp_room": 5500,
+      "fhsa_room": 4000,
+      "prior_loss_balance": 4000,
+      "available_cash": 16500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.04,
+      "fhsa_return": 0.0
+    },
+    "investment": {
+      "tfsa_room": 6500,
+      "tfsa_return": 0.02,
+      "non_registered_limit": 27000,
+      "non_registered_price_return": 0.12,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.0,
+        "XBB": -0.03,
+        "QQQ": 0.22,
+        "VFV": 0.21,
+        "TEC": 0.22,
+        "XEQT": -0.03,
+        "AAPL": -0.25,
+        "MSFT": 0.04,
+        "NVDA": 0.3,
+        "AMZN": 0.14
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_092",
+    "type": "low_income",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 4000,
+      "interest_income": 2250,
+      "realized_capital_gains": 2500,
+      "rrsp_room": 3500,
+      "fhsa_room": 7000,
+      "prior_loss_balance": 0,
+      "available_cash": 0,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": -0.03,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 28500,
+      "tfsa_return": 0.14,
+      "non_registered_limit": 29000,
+      "non_registered_price_return": 0.07,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.1,
+        "XBB": 0.26,
+        "QQQ": 0.02,
+        "VFV": 0.2,
+        "TEC": 0.29,
+        "XEQT": -0.21,
+        "AAPL": -0.05,
+        "MSFT": -0.05,
+        "NVDA": 0.13,
+        "AMZN": 0.22
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_093",
+    "type": "high_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 176000,
+      "interest_income": 1750,
+      "realized_capital_gains": 5000,
+      "rrsp_room": 12000,
+      "fhsa_room": 2500,
+      "prior_loss_balance": 4500,
+      "available_cash": 29500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.04,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 1000,
+      "tfsa_return": 0.1,
+      "non_registered_limit": 36500,
+      "non_registered_price_return": 0.07,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.31,
+        "XBB": 0.03,
+        "QQQ": 0.19,
+        "VFV": 0.04,
+        "TEC": -0.16,
+        "XEQT": -0.04,
+        "AAPL": -0.15,
+        "MSFT": 0.0,
+        "NVDA": -0.1,
+        "AMZN": 0.25
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_094",
+    "type": "no_gains",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 60000,
+      "interest_income": 1250,
+      "realized_capital_gains": 0,
+      "rrsp_room": 14500,
+      "fhsa_room": 7000,
+      "prior_loss_balance": 4000,
+      "available_cash": 11500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.05,
+      "fhsa_return": 0.07
+    },
+    "investment": {
+      "tfsa_room": 12500,
+      "tfsa_return": 0.0,
+      "non_registered_limit": 40000,
+      "non_registered_price_return": 0.04,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.33,
+        "XBB": 0.11,
+        "QQQ": 0.07,
+        "VFV": -0.16,
+        "TEC": -0.06,
+        "XEQT": 0.27,
+        "AAPL": 0.2,
+        "MSFT": -0.15,
+        "NVDA": -0.2,
+        "AMZN": -0.16
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_095",
+    "type": "limited_room",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 169000,
+      "interest_income": 4750,
+      "realized_capital_gains": 25000,
+      "rrsp_room": 1000,
+      "fhsa_room": 2000,
+      "prior_loss_balance": 7500,
+      "available_cash": 6000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.09,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 1000,
+      "tfsa_return": -0.07,
+      "non_registered_limit": 2000,
+      "non_registered_price_return": 0.18,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.13,
+        "XBB": 0.19,
+        "QQQ": -0.11,
+        "VFV": 0.21,
+        "TEC": -0.19,
+        "XEQT": -0.25,
+        "AAPL": 0.25,
+        "MSFT": 0.31,
+        "NVDA": -0.02,
+        "AMZN": -0.24
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  },
+  {
+    "id": "case_096",
+    "type": "ordinary",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 130000,
+      "interest_income": 500,
+      "realized_capital_gains": 20000,
+      "rrsp_room": 19500,
+      "fhsa_room": 7500,
+      "prior_loss_balance": 3500,
+      "available_cash": 12000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.04,
+      "fhsa_return": 0.08
+    },
+    "investment": {
+      "tfsa_room": 12000,
+      "tfsa_return": -0.04,
+      "non_registered_limit": 42500,
+      "non_registered_price_return": -0.07,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.25
+    },
+    "instrument_scenario": {
+      "risk_score": 1,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.34,
+        "XBB": -0.01,
+        "QQQ": 0.23,
+        "VFV": 0.08,
+        "TEC": -0.12,
+        "XEQT": -0.1,
+        "AAPL": -0.2,
+        "MSFT": -0.13,
+        "NVDA": 0.09,
+        "AMZN": -0.04
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 1,
+      "FHSA": 3,
+      "TFSA": 5
+    }
+  },
+  {
+    "id": "case_097",
+    "type": "low_income",
+    "tax": {
+      "year": 2023,
+      "province": "ON",
+      "ordinary_income": 18000,
+      "interest_income": 3250,
+      "realized_capital_gains": 4500,
+      "rrsp_room": 9000,
+      "fhsa_room": 7000,
+      "prior_loss_balance": 500,
+      "available_cash": 1500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.03,
+      "fhsa_return": -0.07
+    },
+    "investment": {
+      "tfsa_room": 18000,
+      "tfsa_return": 0.15,
+      "non_registered_limit": 8000,
+      "non_registered_price_return": -0.04,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 2,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.16,
+        "XBB": 0.25,
+        "QQQ": 0.35,
+        "VFV": -0.04,
+        "TEC": -0.25,
+        "XEQT": 0.22,
+        "AAPL": 0.15,
+        "MSFT": 0.3,
+        "NVDA": 0.08,
+        "AMZN": 0.16
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 2,
+      "FHSA": 4,
+      "TFSA": 1
+    }
+  },
+  {
+    "id": "case_098",
+    "type": "high_income",
+    "tax": {
+      "year": 2024,
+      "province": "ON",
+      "ordinary_income": 291000,
+      "interest_income": 1000,
+      "realized_capital_gains": 18000,
+      "rrsp_room": 6500,
+      "fhsa_room": 3500,
+      "prior_loss_balance": 8000,
+      "available_cash": 49500,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": 0.02,
+      "fhsa_return": -0.09
+    },
+    "investment": {
+      "tfsa_room": 8500,
+      "tfsa_return": -0.1,
+      "non_registered_limit": 7000,
+      "non_registered_price_return": 0.17,
+      "non_registered_interest_rate": 0.03,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 3,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.0,
+        "XBB": -0.01,
+        "QQQ": -0.11,
+        "VFV": 0.26,
+        "TEC": -0.16,
+        "XEQT": -0.19,
+        "AAPL": -0.2,
+        "MSFT": -0.03,
+        "NVDA": 0.04,
+        "AMZN": 0.25
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 3,
+      "FHSA": 5,
+      "TFSA": 2
+    }
+  },
+  {
+    "id": "case_099",
+    "type": "no_gains",
+    "tax": {
+      "year": 2025,
+      "province": "ON",
+      "ordinary_income": 88000,
+      "interest_income": 0,
+      "realized_capital_gains": 0,
+      "rrsp_room": 16000,
+      "fhsa_room": 4500,
+      "prior_loss_balance": 2000,
+      "available_cash": 36000,
+      "fhsa_eligible": true,
+      "step": 500,
+      "rrsp_return": -0.06,
+      "fhsa_return": 0.12
+    },
+    "investment": {
+      "tfsa_room": 28000,
+      "tfsa_return": 0.13,
+      "non_registered_limit": 14000,
+      "non_registered_price_return": 0.09,
+      "non_registered_interest_rate": 0.0,
+      "non_registered_sale_fraction": 1
+    },
+    "instrument_scenario": {
+      "risk_score": 4,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": 0.27,
+        "XBB": 0.07,
+        "QQQ": 0.12,
+        "VFV": 0.28,
+        "TEC": 0.21,
+        "XEQT": 0.07,
+        "AAPL": 0.26,
+        "MSFT": 0.2,
+        "NVDA": 0.0,
+        "AMZN": -0.09
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 4,
+      "FHSA": 1,
+      "TFSA": 3
+    }
+  },
+  {
+    "id": "case_100",
+    "type": "limited_room",
+    "tax": {
+      "year": 2026,
+      "province": "ON",
+      "ordinary_income": 115000,
+      "interest_income": 2500,
+      "realized_capital_gains": 2000,
+      "rrsp_room": 2500,
+      "fhsa_room": 500,
+      "prior_loss_balance": 5000,
+      "available_cash": 28500,
+      "fhsa_eligible": false,
+      "step": 500,
+      "rrsp_return": 0.01,
+      "fhsa_return": 0.14
+    },
+    "investment": {
+      "tfsa_room": 3000,
+      "tfsa_return": 0.01,
+      "non_registered_limit": 8500,
+      "non_registered_price_return": -0.04,
+      "non_registered_interest_rate": 0.02,
+      "non_registered_sale_fraction": 0.5
+    },
+    "instrument_scenario": {
+      "risk_score": 5,
+      "investment_amount": 10000,
+      "common_return_scenarios": {
+        "GIC-1Y-ILLUSTRATIVE": 0.03,
+        "VSB": -0.17,
+        "XBB": -0.19,
+        "QQQ": -0.22,
+        "VFV": 0.33,
+        "TEC": 0.14,
+        "XEQT": -0.02,
+        "AAPL": -0.14,
+        "MSFT": -0.06,
+        "NVDA": 0.19,
+        "AMZN": -0.15
+      }
+    },
+    "account_risk_scores": {
+      "RRSP": 5,
+      "FHSA": 2,
+      "TFSA": 4
+    }
+  }
+]
