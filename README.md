@@ -1,4 +1,4 @@
-# CSI-4900 Finance Planning
+# Finance Planning
 
 This is a one-year research prototype for Ontario tax-aware investment planning. The combined NSGA-II searches contributions to RRSP, FHSA, TFSA, and non-registered accounts, plus prior-year capital-loss use and the fraction of the non-registered investment sold at year-end. Cases with RESP room also search an education savings contribution. A persona layer adds 2025 Ontario student, employee, and business-owner tax decisions; the business engine has sole-proprietor and Ontario CCPC modes. A second NSGA-II then searches ETF and illustrative GIC allocations for each funded registered account. ETF scenarios use historical bootstrap returns; the risk-1 GIC is a deterministic example-rate scenario. The summary JSON includes both stages. The broader course proposal describes a dual-horizon system; retirement projections and several tax items are still outside this implementation.
 
